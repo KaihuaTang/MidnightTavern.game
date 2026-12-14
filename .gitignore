@@ -1,0 +1,29 @@
+# Installed tools, private captures, render caches and local snapshots
+/node_modules/
+/.work/
+/.venv/
+/preview/
+.DS_Store
+__pycache__/
+*.log
+*.pyc
+*.part
+*.tmp
+*.swp
+.env
+.env.*
+
+# Track the complete playable folder and small companions. The separate
+# embedded edition, backups, ZIPs and their machine-specific inventory
+# are reproducible exports and do not belong in the source history.
+/dist/*
+!/dist/MidnightTavern/
+!/dist/Replays/
+!/dist/MidnightTavern_*.srt
+!/dist/MidnightTavern_*.jpg
+!/dist/MidnightTavern_PlayTheTurn.html
+!/dist/MidnightTavern_NightPartners.mp4
+!/dist/MidnightTavern_Counter.mp4
+!/dist/manifest.json
+!/dist/travel-manifest.json
+

@@ -1,0 +1,211 @@
+{
+  "sha256": "64311d985a2e8c1d7350ecb17bdea0be47ac9330ffb52bd8eec5805b9ee50bed",
+  "bytes": 11447973,
+  "images": 98,
+  "seats": [
+    {
+      "seed": "MT-3635",
+      "turn": 11,
+      "venue": 0,
+      "before": "2036277797d44a341a512a8773071a804679bdd53e69db4be8320252e958adb0",
+      "replay": "e3ca97b253e0529fa3f3040e059e8c46a37d362184724a789a54315b9025da2d",
+      "metric": "attack",
+      "branches": [
+        {
+          "filename": "MT79-MT-3635-T11-A.json",
+          "sha256": "f74a02c0079110756a5b711c1bf4b21d64e55d165d1efe7ba38d9c577c46e1eb",
+          "actions": 4,
+          "score": 81,
+          "damage": 11,
+          "attacks": 11
+        },
+        {
+          "filename": "MT79-MT-3635-T11-B.json",
+          "sha256": "e1bac6c9fd327a38b0c38f9279da19ceb1b0a2980e4b6545b1bc1202aa03130d",
+          "actions": 2,
+          "score": 88,
+          "damage": 11,
+          "attacks": 11
+        },
+        {
+          "filename": "MT79-MT-3635-T11-C.json",
+          "sha256": "cae9dda2769a5fc7e3f3d1a0989b5fb47c77467386ba7d6645c4eebfc20cacfa",
+          "actions": 3,
+          "score": 78,
+          "damage": 11,
+          "attacks": 11
+        }
+      ]
+    },
+    {
+      "seed": "MT-3272",
+      "turn": 5,
+      "venue": 1,
+      "before": "01d1d0f3120cc3ad398625233eb37e1b7d9eaacb5890b37c63a297f8da72cb90",
+      "replay": "4cc37293906636e1dcc590daa27d592434179705c2754c9379a9e45215fae561",
+      "metric": "damage",
+      "branches": [
+        {
+          "filename": "MT79-MT-3272-T5-A.json",
+          "sha256": "77c3715de8917edd028a0b8a9119adbf6e8304e8d8a1e723663e826ba95abb4f",
+          "actions": 5,
+          "score": -4,
+          "damage": -4,
+          "attacks": 9
+        },
+        {
+          "filename": "MT79-MT-3272-T5-B.json",
+          "sha256": "67b0d34f7716f14ce6d8fd0cd6da257319133b9127675006d34c9de636a48ae1",
+          "actions": 4,
+          "score": -5,
+          "damage": -5,
+          "attacks": 8
+        },
+        {
+          "filename": "MT79-MT-3272-T5-C.json",
+          "sha256": "e1ce13e07a192d528b768aea9135ba8ed9f18118c874b06aefe567e56c9a0cdc",
+          "actions": 5,
+          "score": 10,
+          "damage": 10,
+          "attacks": 8
+        }
+      ]
+    },
+    {
+      "seed": "MT-3762",
+      "turn": 4,
+      "venue": 2,
+      "before": "59a40be749d0b8448dad7c62ab1c6740363643856c9c1b5a08199e56877b1874",
+      "replay": "23a7e2d38abde013c4e87f097a27d1dff0f333c3e35e52da3cfe0f542533b34a",
+      "metric": "health",
+      "branches": [
+        {
+          "filename": "MT79-MT-3762-T4-A.json",
+          "sha256": "38a98a34a41d73da8b57cde6042e7deaee9cfb0ca2eb5697b5cc42fba0202ba7",
+          "actions": 7,
+          "score": 19,
+          "damage": 3,
+          "attacks": 4
+        },
+        {
+          "filename": "MT79-MT-3762-T4-B.json",
+          "sha256": "4cf97aadb02c0dcfa6dd2b2273484df02bd57f7cb851fb54af3b670934fae1e1",
+          "actions": 7,
+          "score": 12,
+          "damage": 3,
+          "attacks": 3
+        },
+        {
+          "filename": "MT79-MT-3762-T4-C.json",
+          "sha256": "eadc147aa2231b103004b3366de5eaca1d68957759def98b84b6bcb0a19cdc1d",
+          "actions": 8,
+          "score": 16,
+          "damage": 0,
+          "attacks": 5
+        }
+      ]
+    },
+    {
+      "seed": "MT-2322",
+      "turn": 10,
+      "venue": 3,
+      "before": "e5cb4fbe317b6613a620ae9ce975932e58807dd2221b0aac35fa53169163df3a",
+      "replay": "0a78154e05d3b408c6329a825c74741447beb5458d7c490b184d1e1113df6db5",
+      "metric": "damage",
+      "branches": [
+        {
+          "filename": "MT79-MT-2322-T10-A.json",
+          "sha256": "e93cbc92b8f8d8cd6522e0b8a4d5d1fc00312d7f419fc3744054f67d7035c183",
+          "actions": 14,
+          "score": -14,
+          "damage": -14,
+          "attacks": 14
+        },
+        {
+          "filename": "MT79-MT-2322-T10-B.json",
+          "sha256": "9bd97a19ca49a2a1c9473ddebdfdd00572553706c699ba548354d7f7c46fda85",
+          "actions": 14,
+          "score": 0,
+          "damage": 0,
+          "attacks": 17
+        },
+        {
+          "filename": "MT79-MT-2322-T10-C.json",
+          "sha256": "7b17c7811776ff5a23f1b1fc6e44a7171f05b27010fc1005508f70edcd9291d2",
+          "actions": 14,
+          "score": -9,
+          "damage": -9,
+          "attacks": 18
+        }
+      ]
+    },
+    {
+      "seed": "MT-3433",
+      "turn": 17,
+      "venue": 4,
+      "before": "fe42b8268b06985fb57ff3518852f878175cddd80bfc79e45ec03ed30543d864",
+      "replay": "a89a24dbe68355a712c90564f884138225169ca30586eaea4df4b01e4def2f6e",
+      "metric": "permanent",
+      "branches": [
+        {
+          "filename": "MT79-MT-3433-T17-A.json",
+          "sha256": "64e07cde08c09aac0beb6315ca39be3fae3f77eba504c8ad0cb6694272f835f7",
+          "actions": 3,
+          "score": 93,
+          "damage": 21,
+          "attacks": 15
+        },
+        {
+          "filename": "MT79-MT-3433-T17-B.json",
+          "sha256": "c842d05d109595b43997542c9d11ee47e93d2fd758273d1ac65a00b9d51c04fe",
+          "actions": 3,
+          "score": 51,
+          "damage": 10,
+          "attacks": 16
+        },
+        {
+          "filename": "MT79-MT-3433-T17-C.json",
+          "sha256": "4b85e7bf5db42de63c2a3a59f0a3187b8c26a1e67397ebeccc55a3de7557ed15",
+          "actions": 3,
+          "score": 111,
+          "damage": 21,
+          "attacks": 14
+        }
+      ]
+    },
+    {
+      "seed": "MT-4464",
+      "turn": 16,
+      "venue": 5,
+      "before": "05124814abea046c69cf354b1d1cbc1a55d42d6ce3c1308525110ef25aa5758a",
+      "replay": "4cef33fbce855e737db1cffbe5010c1c6a0bb7813dbacc02307dbae9566f4f24",
+      "metric": "damage",
+      "branches": [
+        {
+          "filename": "MT79-MT-4464-T16-A.json",
+          "sha256": "b6226fd8dfbbfb708ae7cc8edb224daaded3cdc68aa04ebb1df1a522502fe439",
+          "actions": 2,
+          "score": 8,
+          "damage": 8,
+          "attacks": 19
+        },
+        {
+          "filename": "MT79-MT-4464-T16-B.json",
+          "sha256": "eced2860710bbd410d4696e4e1c94819b76111b526bb531b87c0c79a2ef338eb",
+          "actions": 3,
+          "score": 0,
+          "damage": 0,
+          "attacks": 17
+        },
+        {
+          "filename": "MT79-MT-4464-T16-C.json",
+          "sha256": "1994688be4b15d8d60b8c86e93bbe7f135def53a03ca113f8becdb129ac1ad8e",
+          "actions": 3,
+          "score": -8,
+          "damage": -8,
+          "attacks": 19
+        }
+      ]
+    }
+  ]
+}

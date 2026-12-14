@@ -1,0 +1,12 @@
+{
+  "game": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+  "movie": "2f51f770733d48cf1116d3cba9aa6c932c056f3e1c0dd054451ee8d8670a0f3b",
+  "bytes": 98479395,
+  "frames": 2880,
+  "comparedWith": "Every original 2560 × 1440 game capture, resized to 1920 × 1080, BT.709 limited range",
+  "libvmaf": "86da14d",
+  "mean": 98.074,
+  "p01": 91.643,
+  "minimum": 85.239,
+  "lowestFrame": 2878
+}

@@ -1,0 +1,2129 @@
+{
+  "game": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+  "distribution": "c36f2ba6605de8ebd63951e47dec0e8d68f6590a4f7f276b2abc846e42d21238",
+  "embedded": 48,
+  "toolsHash": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+  "editions": {
+    "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa": 46
+  },
+  "sources": [
+    [
+      "MT-3635",
+      "MidnightTavern-1-Roof-BossCat.json",
+      "e3ca97b253e0529fa3f3040e059e8c46a37d362184724a789a54315b9025da2d"
+    ],
+    [
+      "MT-3272",
+      "MidnightTavern-2-Ocean-LadyWhiteSnake.json",
+      "4cc37293906636e1dcc590daa27d592434179705c2754c9379a9e45215fae561"
+    ],
+    [
+      "MT-3762",
+      "MidnightTavern-3-Fair-GlassHart.json",
+      "23a7e2d38abde013c4e87f097a27d1dff0f333c3e35e52da3cfe0f542533b34a"
+    ],
+    [
+      "MT-2322",
+      "MidnightTavern-4-Station-PortEngineer.json",
+      "0a78154e05d3b408c6329a825c74741447beb5458d7c490b184d1e1113df6db5"
+    ],
+    [
+      "MT-3433",
+      "MidnightTavern-5-Court-CrimsonLong.json",
+      "a89a24dbe68355a712c90564f884138225169ca30586eaea4df4b01e4def2f6e"
+    ],
+    [
+      "MT-4464",
+      "MidnightTavern-6-Throne-Roarbugle.json",
+      "4cef33fbce855e737db1cffbe5010c1c6a0bb7813dbacc02307dbae9566f4f24"
+    ]
+  ],
+  "subtitles": "8d8b6c5dead4edabe9438212a789f55ea7297c6d69d0d47bafb8cf0117e3b17c",
+  "chapters": [
+    [
+      0,
+      "十二个零点",
+      "Twelve midnights"
+    ],
+    [
+      5,
+      "猫与信号员",
+      "Cat and signaler"
+    ],
+    [
+      13.5,
+      "八人入席",
+      "Eight seats"
+    ],
+    [
+      22.5,
+      "酒馆规矩",
+      "House rules"
+    ],
+    [
+      27,
+      "金色三连",
+      "Golden Triple"
+    ],
+    [
+      31.5,
+      "七个位置",
+      "Seven slots"
+    ],
+    [
+      47.5,
+      "回家的路",
+      "The way home"
+    ],
+    [
+      60,
+      "六座战场",
+      "Six venues"
+    ],
+    [
+      64,
+      "只剩两血",
+      "Two Health left"
+    ],
+    [
+      76,
+      "镜中决战",
+      "In the mirror"
+    ],
+    [
+      84,
+      "零时酒馆",
+      "Midnight Tavern"
+    ]
+  ],
+  "captions": 31,
+  "record": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 30,
+    "format": "png",
+    "mode": "WebGL2",
+    "soundEvents": 220,
+    "extraCues": 53
+  },
+  "media": {
+    "sha256": "2f51f770733d48cf1116d3cba9aa6c932c056f3e1c0dd054451ee8d8670a0f3b",
+    "seconds": 96,
+    "frames": 2880,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "video": "H.264 High / 4:2:0 / 30 fps / BT.709",
+    "audio": "AAC stereo / 48000 Hz",
+    "samples": 4608000,
+    "lufsI": -14.9,
+    "truePeak": -1.9,
+    "correlation": 0.643,
+    "longestFreeze": 0,
+    "range": 5.2,
+    "chapters": 11,
+    "subtitles": 31,
+    "fastStart": true,
+    "darkFrames": [
+      0,
+      1,
+      2,
+      3,
+      2489,
+      2490,
+      2491,
+      2492,
+      2493,
+      2494,
+      2495,
+      2496,
+      2503,
+      2504,
+      2505,
+      2506,
+      2507,
+      2508,
+      2509,
+      2510,
+      2511,
+      2512,
+      2513,
+      2877,
+      2878,
+      2879
+    ],
+    "medianBrightness": 58.3,
+    "meanAbsFrameChange": 8,
+    "alternate": {
+      "sha256": "8ce9bb40033b634a78f669a32c93dfe6d3638f990054f1ddd78c812e53f461bb",
+      "mp4": "2f51f770733d48cf1116d3cba9aa6c932c056f3e1c0dd054451ee8d8670a0f3b",
+      "bytes": 45064656,
+      "frames": 2880,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "codec": "VP9 + Opus",
+      "samples": 4608000,
+      "lufsI": -14.8,
+      "truePeak": -1.8,
+      "audioCorrelationToMP4": 0.99604,
+      "lumaMeanDelta": 1.3262,
+      "letteringLumaMeanDelta": 1.1167
+    },
+    "bytes": 98479395
+  },
+  "shots": [
+    {
+      "key": "junction",
+      "take": "d55cd6cc139c029450f5fbd4cddebcb9b1bf35667d8c673e092bd9bae1b85663",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "story",
+      "first": 0,
+      "last": 89,
+      "setup": {
+        "gl": true,
+        "screen": "story",
+        "dialog": ""
+      },
+      "actions": [],
+      "cues": 0
+    },
+    {
+      "key": "twelve",
+      "take": "b4f33d01b85a0758fa34cc32bb9a0f9cca41e2b146217e7520230a9a1037dac1",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "home",
+      "first": 90,
+      "last": 149,
+      "setup": {
+        "gl": true,
+        "screen": "home",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 104092,
+      "actions": [],
+      "cues": 1
+    },
+    {
+      "key": "owner",
+      "take": "552c87f0985fd6a4953244e70587a8a1aa136b8b3a3e64c07701708ba1b4cb95",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "home",
+      "first": 150,
+      "last": 239,
+      "setup": {
+        "gl": true,
+        "screen": "home",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 279088,
+      "actions": [],
+      "cues": 4
+    },
+    {
+      "key": "pilot",
+      "take": "ebca7cf1fd24f55d7a679fc9b04dfea13d220eaac5482b91fdeea6c90bd2a8e6",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "home",
+      "first": 240,
+      "last": 329,
+      "setup": {
+        "gl": true,
+        "screen": "home",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 107368,
+      "actions": [],
+      "cues": 9
+    },
+    {
+      "key": "spread",
+      "take": "93a682fdcf7003616f9215819e5b67356fd3793b1b58ca2d8afe1d154c6dd712",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "home",
+      "first": 330,
+      "last": 404,
+      "setup": {
+        "gl": true,
+        "screen": "home",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 106048,
+      "actions": [],
+      "cues": 7
+    },
+    {
+      "key": "draft",
+      "take": "3f5cc0bd98cecfde738fdf1921cbc8896f6f35ec9c2f9b379e52b33caa6182e4",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "draft",
+      "first": 405,
+      "last": 479,
+      "setup": {
+        "seed": "MT-3635",
+        "round": 0,
+        "venue": 0,
+        "gl": true,
+        "screen": "draft",
+        "dialog": ""
+      },
+      "actions": [
+        {
+          "t": 0.86,
+          "name": "select",
+          "i": 0,
+          "dialog": ""
+        }
+      ],
+      "cues": 2
+    },
+    {
+      "key": "board",
+      "take": "358c6d5a01e872c900ba0bcd7a1a5317f2afcdd180e483e96ceeb543d6bd1520",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "gate",
+      "first": 480,
+      "last": 539,
+      "setup": {
+        "seed": "MT-3635",
+        "round": 1,
+        "venue": 0,
+        "first": 68,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 151383,
+      "actions": [],
+      "cues": 2
+    },
+    {
+      "key": "deal",
+      "take": "d3887b1008849e3f3cc339565283e646dded59f1b2ce5d78d1b8c85e0f041f99",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "shop",
+      "first": 540,
+      "last": 629,
+      "setup": {
+        "seed": "MT-3635",
+        "round": 1,
+        "venue": 0,
+        "first": 68,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 151769,
+      "actions": [
+        {
+          "t": 0.71,
+          "name": "buy",
+          "i": 2,
+          "hand": [
+            3
+          ],
+          "board": [],
+          "gold": 1,
+          "dialog": ""
+        },
+        {
+          "t": 1.65,
+          "name": "play",
+          "i": 0,
+          "hand": [],
+          "board": [
+            3
+          ],
+          "gold": 1,
+          "dialog": ""
+        },
+        {
+          "t": 2.47,
+          "name": "roll",
+          "hand": [],
+          "board": [
+            3
+          ],
+          "gold": 0,
+          "dialog": ""
+        }
+      ],
+      "cues": 14
+    },
+    {
+      "key": "up",
+      "take": "2ec3fc5c410a3a780a946850eaff7124160191ac10cf2d2a6cef73c0d48d4571",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "shop",
+      "first": 630,
+      "last": 674,
+      "setup": {
+        "seed": "MT-3635",
+        "round": 2,
+        "venue": 0,
+        "first": 68,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 153593,
+      "actions": [
+        {
+          "t": 0.47,
+          "name": "level",
+          "hand": [],
+          "board": [
+            3
+          ],
+          "gold": 0,
+          "dialog": ""
+        }
+      ],
+      "cues": 1
+    },
+    {
+      "key": "power",
+      "take": "63c56edb3125895aacdbc89872c2ae01fc6a48c5f7554e613944531b4c324717",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "shop",
+      "first": 675,
+      "last": 749,
+      "setup": {
+        "seed": "MT-3272",
+        "round": 5,
+        "venue": 1,
+        "first": 13,
+        "gl": true,
+        "screen": "shop",
+        "dialog": "discover"
+      },
+      "trianglesOnLastFrame": 225090,
+      "actions": [
+        {
+          "t": 1.97,
+          "name": "choose",
+          "i": 2,
+          "hand": [],
+          "board": [
+            12,
+            9,
+            20,
+            14,
+            16,
+            3
+          ],
+          "gold": 7,
+          "dialog": ""
+        }
+      ],
+      "cues": 2
+    },
+    {
+      "key": "fair",
+      "take": "f26d50c42abf7a87caaa98a03c6079ef06793528d9168daafe6e89d85b7b24e4",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "shop",
+      "first": 750,
+      "last": 809,
+      "setup": {
+        "seed": "MT-3762",
+        "round": 4,
+        "venue": 2,
+        "first": 32,
+        "gl": true,
+        "screen": "shop",
+        "dialog": "market"
+      },
+      "trianglesOnLastFrame": 192085,
+      "actions": [
+        {
+          "t": -0.16,
+          "name": "market-open",
+          "hand": [],
+          "board": [
+            1,
+            10
+          ],
+          "gold": 6,
+          "dialog": "market"
+        },
+        {
+          "t": 1.49,
+          "name": "market",
+          "i": 2,
+          "hand": [
+            31
+          ],
+          "board": [
+            1,
+            10
+          ],
+          "gold": 4,
+          "dialog": ""
+        }
+      ],
+      "cues": 2
+    },
+    {
+      "key": "three",
+      "take": "0a8e76c867d975eb1c5ae09dfd87b15725014abe6f0b78c09e02d22d5f1b6124",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "shop",
+      "first": 810,
+      "last": 899,
+      "setup": {
+        "seed": "MT-2322",
+        "round": 10,
+        "venue": 3,
+        "first": 73,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 140410,
+      "actions": [
+        {
+          "t": 0.29,
+          "name": "buy",
+          "i": 0,
+          "hand": [
+            89,
+            90,
+            97
+          ],
+          "board": [
+            76,
+            80,
+            40,
+            58,
+            42
+          ],
+          "gold": 7,
+          "dialog": ""
+        },
+        {
+          "t": 2.54,
+          "name": "play",
+          "i": 2,
+          "hand": [
+            89,
+            90
+          ],
+          "board": [
+            76,
+            80,
+            40,
+            58,
+            42,
+            97
+          ],
+          "gold": 7,
+          "dialog": ""
+        }
+      ],
+      "cues": 7
+    },
+    {
+      "key": "find",
+      "take": "2b064d2d64c09ad9a0f2946dc55ded8ff815bf1f960080e5fdd9125e155248ac",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "shop",
+      "first": 900,
+      "last": 944,
+      "setup": {
+        "seed": "MT-2322",
+        "round": 10,
+        "venue": 3,
+        "first": 73,
+        "gl": true,
+        "screen": "shop",
+        "dialog": "discover"
+      },
+      "trianglesOnLastFrame": 137276,
+      "actions": [
+        {
+          "t": -3.2,
+          "name": "buy",
+          "i": 0,
+          "hand": [
+            89,
+            90,
+            97
+          ],
+          "board": [
+            76,
+            80,
+            40,
+            58,
+            42
+          ],
+          "gold": 7,
+          "dialog": ""
+        },
+        {
+          "t": -1.52,
+          "name": "play",
+          "i": 2,
+          "hand": [
+            89,
+            90
+          ],
+          "board": [
+            76,
+            80,
+            40,
+            58,
+            42,
+            97
+          ],
+          "gold": 7,
+          "dialog": ""
+        },
+        {
+          "t": 1.25,
+          "name": "choose",
+          "i": 1,
+          "hand": [
+            89,
+            90,
+            99
+          ],
+          "board": [
+            76,
+            80,
+            40,
+            58,
+            42,
+            97
+          ],
+          "gold": 7,
+          "dialog": ""
+        }
+      ],
+      "cues": 3
+    },
+    {
+      "key": "line",
+      "take": "f6263f57b9cc5d5d8fb722f8f6776741fdf167e33cdb37fb98dd24490f8ecc20",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 945,
+      "last": 974,
+      "setup": {
+        "seed": "MT-2322",
+        "round": 10,
+        "venue": 3,
+        "duel": 3686224755,
+        "first": 73,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 158030,
+      "actions": [],
+      "cues": 2
+    },
+    {
+      "key": "rain",
+      "take": "0c1489aa47a6a122d2f26587217969bf65d749b3ad06bbcdb297bbc999769cbe",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 975,
+      "last": 1019,
+      "setup": {
+        "seed": "MT-2322",
+        "round": 10,
+        "venue": 3,
+        "duel": 3686224755,
+        "first": 73,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 121514,
+      "actions": [],
+      "cues": 8
+    },
+    {
+      "key": "wing",
+      "take": "9787cca69ebc4d4ebbe21a53be9f3e7f2dd5bff71b9624d2b4507ce7884e5ea1",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 1020,
+      "last": 1064,
+      "setup": {
+        "seed": "MT-2322",
+        "round": 10,
+        "venue": 3,
+        "duel": 3686224755,
+        "first": 73,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 118118,
+      "actions": [],
+      "cues": 10
+    },
+    {
+      "key": "hatch",
+      "take": "8005ee00d820cd0f35a1a3b8f5af8bde4b574c05b92cca7eb1ecf952d3730c3e",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 1065,
+      "last": 1139,
+      "setup": {
+        "seed": "MT-3635",
+        "round": 11,
+        "venue": 0,
+        "duel": 1857551801,
+        "first": 68,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 102215,
+      "actions": [],
+      "cues": 11
+    },
+    {
+      "key": "swarm",
+      "take": "0f161454c1fe89df39dfa77fbbe063c28065cd10683a9cecac19d01ecb4ddd77",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 1140,
+      "last": 1184,
+      "setup": {
+        "seed": "MT-3635",
+        "round": 11,
+        "venue": 0,
+        "duel": 1857551801,
+        "first": 68,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 142351,
+      "actions": [],
+      "cues": 6
+    },
+    {
+      "key": "trail",
+      "take": "7a1a9a365b84ac09e385a9a22c8f7c6c33fba46be70efdef5b9cb8da534f9476",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 1185,
+      "last": 1259,
+      "setup": {
+        "seed": "MT-3433",
+        "round": 17,
+        "venue": 4,
+        "duel": 988600794,
+        "first": 75,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 217971,
+      "actions": [],
+      "cues": 7
+    },
+    {
+      "key": "train",
+      "take": "e32709b8ca6e28cbc6ebaa1527eec7d9020f278257cc33bb12cef77ba3f57e4b",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 1260,
+      "last": 1319,
+      "setup": {
+        "seed": "MT-3762",
+        "round": 11,
+        "venue": 2,
+        "duel": 904865145,
+        "first": 32,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 172150,
+      "actions": [],
+      "cues": 7
+    },
+    {
+      "key": "breaker",
+      "take": "90e251b1a73852ca13eb2c76f465c4ed943f0b9d066e2b39bc953d6c471b024f",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 1320,
+      "last": 1364,
+      "setup": {
+        "seed": "MT-3272",
+        "round": 12,
+        "venue": 1,
+        "duel": 637971600,
+        "first": 13,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 143720,
+      "actions": [],
+      "cues": 4
+    },
+    {
+      "key": "ring",
+      "take": "6becb37fb1cf2c9e65506dd0d6435b611231fd6aab3c7faf7889896e971e33fb",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 1365,
+      "last": 1424,
+      "setup": {
+        "seed": "MT-3272",
+        "round": 12,
+        "venue": 1,
+        "duel": 637971600,
+        "first": 13,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 187026,
+      "actions": [],
+      "cues": 9
+    },
+    {
+      "key": "timetable",
+      "take": "3b3789ec6702c023c42c6b8d64cd3172f74364da2ccc33fd5181f9f49935ddf4",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "story",
+      "first": 1425,
+      "last": 1514,
+      "setup": {
+        "gl": true,
+        "screen": "story",
+        "dialog": ""
+      },
+      "actions": [],
+      "cues": 0
+    },
+    {
+      "key": "wish",
+      "take": "ba567bc93f12b1e1f5571fd60e928d221f9bbfa99bb28e2ead5a1aee7c7143d1",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "story",
+      "first": 1515,
+      "last": 1574,
+      "setup": {
+        "gl": true,
+        "screen": "story",
+        "dialog": ""
+      },
+      "actions": [],
+      "cues": 0
+    },
+    {
+      "key": "puzzle",
+      "take": "c011f79d0d1f3ab72bbf955ef749b9c7345f30dd7ec6aef6e76718cfc59bc145",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "story",
+      "first": 1575,
+      "last": 1664,
+      "setup": {
+        "gl": true,
+        "screen": "story",
+        "dialog": ""
+      },
+      "actions": [
+        {
+          "t": 0.59,
+          "name": "st-pick",
+          "i": 1,
+          "dialog": ""
+        },
+        {
+          "t": 1.52,
+          "name": "st-play",
+          "dialog": ""
+        }
+      ],
+      "cues": 5
+    },
+    {
+      "key": "ticket",
+      "take": "e36661c3f6b38e004080f21c5151939bf1c6166c0eab9ef1ea5fdf8713ddd1f8",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "story",
+      "first": 1665,
+      "last": 1739,
+      "setup": {
+        "gl": true,
+        "screen": "story",
+        "dialog": ""
+      },
+      "actions": [],
+      "cues": 0
+    },
+    {
+      "key": "letter",
+      "take": "4010418bb8a0b9b8da27668b41103d3aef494a5af513c7338d8d764ce36fb8e9",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "story",
+      "first": 1740,
+      "last": 1799,
+      "setup": {
+        "gl": true,
+        "screen": "story",
+        "dialog": ""
+      },
+      "actions": [],
+      "cues": 0
+    },
+    {
+      "key": "rail0",
+      "take": "6180f40eb622aeefcb67309f970d8c1701530f89c6843d21f94a7032392f7cd0",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "corner",
+      "first": 1800,
+      "last": 1829,
+      "setup": {
+        "seed": "MT-3635",
+        "round": 1,
+        "venue": 0,
+        "first": 68,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 101841,
+      "actions": [
+        {
+          "t": 0.025,
+          "name": "touch",
+          "hand": [],
+          "board": [],
+          "gold": 3,
+          "dialog": ""
+        }
+      ],
+      "cues": 1
+    },
+    {
+      "key": "rail1",
+      "take": "86fa112972e70eea79d770d6ec0c4da50251549555dff583880ba90c43c0a196",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "corner",
+      "first": 1830,
+      "last": 1859,
+      "setup": {
+        "seed": "MT-3272",
+        "round": 1,
+        "venue": 1,
+        "first": 13,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 152356,
+      "actions": [
+        {
+          "t": 0.025,
+          "name": "touch",
+          "hand": [],
+          "board": [],
+          "gold": 3,
+          "dialog": ""
+        }
+      ],
+      "cues": 1
+    },
+    {
+      "key": "rail2",
+      "take": "525d845b5d75cbe3661ef14947aa724c61acecc3cdd621ba36a143b64e4b8f4d",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "corner",
+      "first": 1860,
+      "last": 1874,
+      "setup": {
+        "seed": "MT-3762",
+        "round": 1,
+        "venue": 2,
+        "first": 32,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 119811,
+      "actions": [
+        {
+          "t": 0.025,
+          "name": "touch",
+          "hand": [],
+          "board": [],
+          "gold": 3,
+          "dialog": ""
+        }
+      ],
+      "cues": 1
+    },
+    {
+      "key": "rail3",
+      "take": "4114e18e49c8a907482289c8a62dd2010e6ea10301c268544b655aabccf5eba8",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "corner",
+      "first": 1875,
+      "last": 1889,
+      "setup": {
+        "seed": "MT-2322",
+        "round": 1,
+        "venue": 3,
+        "first": 73,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 108818,
+      "actions": [
+        {
+          "t": 0.025,
+          "name": "touch",
+          "hand": [],
+          "board": [],
+          "gold": 3,
+          "dialog": ""
+        }
+      ],
+      "cues": 1
+    },
+    {
+      "key": "rail4",
+      "take": "e2f74dec9b1105428de7a2199895bf4ca0e79600d5a338bdc020369d5cbf4ca8",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "corner",
+      "first": 1890,
+      "last": 1904,
+      "setup": {
+        "seed": "MT-3433",
+        "round": 1,
+        "venue": 4,
+        "first": 75,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 189411,
+      "actions": [
+        {
+          "t": 0.025,
+          "name": "touch",
+          "hand": [],
+          "board": [],
+          "gold": 3,
+          "dialog": ""
+        }
+      ],
+      "cues": 1
+    },
+    {
+      "key": "rail5",
+      "take": "b67a8852199bc58d0a0ffd5c85f5ec2ecc45d544494965d5cb48385a3611e4d2",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "corner",
+      "first": 1905,
+      "last": 1919,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 1,
+        "venue": 5,
+        "first": 82,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 107560,
+      "actions": [
+        {
+          "t": 0.025,
+          "name": "touch",
+          "hand": [],
+          "board": [],
+          "gold": 3,
+          "dialog": ""
+        }
+      ],
+      "cues": 1
+    },
+    {
+      "key": "danger",
+      "take": "053f878c5ce9de334b969a623d9130aad28ddce4d7e3f1d60a459820d5453b0f",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 1920,
+      "last": 1994,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 11,
+        "venue": 5,
+        "duel": 993707668,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 162522,
+      "actions": [],
+      "cues": 6
+    },
+    {
+      "key": "mirror",
+      "take": "fd822f44642c3829cef4c2fc35278eb2a0753c0ddee4a59e02e3ee1f626c5fd5",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "shop",
+      "first": 1995,
+      "last": 2069,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 15,
+        "venue": 5,
+        "first": 82,
+        "gl": true,
+        "screen": "shop",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 169734,
+      "actions": [
+        {
+          "t": -6,
+          "name": "buy",
+          "i": 6,
+          "hand": [
+            79,
+            152,
+            164,
+            181
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 8,
+          "dialog": ""
+        },
+        {
+          "t": -5.6,
+          "name": "play",
+          "i": 3,
+          "hand": [
+            79,
+            152,
+            164,
+            181
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 8,
+          "dialog": ""
+        },
+        {
+          "t": -5.15,
+          "name": "target",
+          "i": 73,
+          "hand": [
+            79,
+            152,
+            164
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 8,
+          "dialog": ""
+        },
+        {
+          "t": -4.48,
+          "name": "roll",
+          "hand": [
+            79,
+            152,
+            164
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 8,
+          "dialog": ""
+        },
+        {
+          "t": -3.81,
+          "name": "buy",
+          "i": 6,
+          "hand": [
+            79,
+            152,
+            164,
+            188
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 6,
+          "dialog": ""
+        },
+        {
+          "t": -3.46,
+          "name": "play",
+          "i": 3,
+          "hand": [
+            79,
+            152,
+            164,
+            188
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 6,
+          "dialog": ""
+        },
+        {
+          "t": -2.99,
+          "name": "target",
+          "i": 73,
+          "hand": [
+            79,
+            152,
+            164
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 6,
+          "dialog": ""
+        },
+        {
+          "t": -2.23,
+          "name": "roll",
+          "hand": [
+            79,
+            152,
+            164
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 5,
+          "dialog": ""
+        },
+        {
+          "t": -1.51,
+          "name": "buy",
+          "i": 6,
+          "hand": [
+            79,
+            152,
+            164,
+            195
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 0,
+          "dialog": ""
+        },
+        {
+          "t": 0.07,
+          "name": "play",
+          "i": 3,
+          "hand": [
+            79,
+            152,
+            164,
+            195
+          ],
+          "board": [
+            73,
+            27,
+            75,
+            44,
+            46,
+            103,
+            50
+          ],
+          "gold": 0,
+          "dialog": ""
+        },
+        {
+          "t": 0.93,
+          "name": "target",
+          "i": 27,
+          "hand": [
+            79,
+            152,
+            164,
+            197
+          ],
+          "board": [
+            73,
+            75,
+            44,
+            103,
+            50
+          ],
+          "gold": 2,
+          "dialog": ""
+        },
+        {
+          "t": 2.425,
+          "name": "play",
+          "i": 3,
+          "hand": [
+            79,
+            152,
+            164
+          ],
+          "board": [
+            73,
+            75,
+            44,
+            103,
+            50,
+            197
+          ],
+          "gold": 2,
+          "dialog": ""
+        }
+      ],
+      "cues": 5
+    },
+    {
+      "key": "final",
+      "take": "81b346c1f49db5011d52a2e85b3220316f6968d776603251a732133a2d06363f",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 2070,
+      "last": 2129,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 186804,
+      "actions": [],
+      "cues": 8
+    },
+    {
+      "key": "copy",
+      "take": "165354b241eb362c96eda48d46437873f519063d6a43e5c3359401e601256461",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 2130,
+      "last": 2174,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 108380,
+      "actions": [],
+      "cues": 2
+    },
+    {
+      "key": "tear",
+      "take": "d830ecee5318857e638b7a85b27b15f50a8fba6dc1ff0ca00e7f9022d217f76e",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 2175,
+      "last": 2234,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 103556,
+      "actions": [],
+      "cues": 10
+    },
+    {
+      "key": "cross",
+      "take": "59eede12c3e354b9564f4b72de242105599228ba503b08a508151fc3168d2397",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 2235,
+      "last": 2279,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 109078,
+      "actions": [],
+      "cues": 8
+    },
+    {
+      "key": "duel",
+      "take": "2e9f84eafef196ec82dc33aefee6b510b0d2680a1877f28fe94a4e99af2e31d6",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 2280,
+      "last": 2354,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 85766,
+      "actions": [],
+      "cues": 13
+    },
+    {
+      "key": "twin",
+      "take": "cb23dec8ee84475650e0386e04111c77bc6b880bd1cd212b8a08a015c6c9d201",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 2355,
+      "last": 2384,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 130038,
+      "actions": [],
+      "cues": 6
+    },
+    {
+      "key": "last",
+      "take": "12a1b1470059bbc676b8ad347fc021572c6d165a6f0fde7c51faa99c7e39d55a",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 2385,
+      "last": 2444,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 143852,
+      "actions": [],
+      "cues": 7
+    },
+    {
+      "key": "finish",
+      "take": "707da7f0e5a5b3a6e3ad4d230ca027be602a0650aaefcfc332b7280ec3f00f92",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "battle",
+      "first": 2445,
+      "last": 2489,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 160688,
+      "actions": [],
+      "cues": 3
+    },
+    {
+      "key": "breath",
+      "take": "640dd6ac2e369a9b8d45b39f627484c6c17ebb78b4f9873e169f38614b2c4d4a",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "still",
+      "first": 2490,
+      "last": 2519,
+      "setup": {
+        "gl": true,
+        "screen": "home",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 160688,
+      "actions": [],
+      "cues": 0
+    },
+    {
+      "key": "trophy",
+      "take": "f68660d4c810bf2551d129b7234aea898bdc4ebb8c6fb8aa6635665abe07fe3f",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "cup",
+      "first": 2520,
+      "last": 2624,
+      "setup": {
+        "seed": "MT-4464",
+        "round": 16,
+        "venue": 5,
+        "duel": 1152358085,
+        "first": 82,
+        "gl": true,
+        "screen": "battle",
+        "dialog": "outcome"
+      },
+      "trianglesOnLastFrame": 160688,
+      "actions": [],
+      "cues": 3
+    },
+    {
+      "key": "sign",
+      "take": "4450fd6671e08b7da31442d1486bf1ee9743084a9e6d181d97a3a73547c7ee52",
+      "edition": "c382262023ba7626bf8f85432b5ffdce3fe88f8b56275f5fa12987e67047a9fa",
+      "mode": "home",
+      "first": 2625,
+      "last": 2879,
+      "setup": {
+        "gl": true,
+        "screen": "home",
+        "dialog": ""
+      },
+      "trianglesOnLastFrame": 106048,
+      "actions": [],
+      "cues": 20
+    }
+  ],
+  "manual": {
+    "pages": 36,
+    "links": 153,
+    "sha256": "128dcf61c4194d5e87417e17c0be7495637793f6dc80ca1aa2e60438b9fc6dcf",
+    "captures": [
+      {
+        "key": "copy",
+        "sourceGame": "MT-4464",
+        "round": 16,
+        "place": "battle",
+        "dialog": "",
+        "photo": false,
+        "mode": 1,
+        "seconds": 2.191,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "b63a0d3bc2ab203e6d1c271e99ec7d1357c41564949cfeb37fe8e265ec612602"
+      },
+      {
+        "key": "desk",
+        "sourceGame": "MT-3433",
+        "round": 11,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "midpoints": [
+          [
+            "shop",
+            314,
+            241
+          ],
+          [
+            "shop",
+            476,
+            241
+          ],
+          [
+            "shop",
+            638,
+            241
+          ],
+          [
+            "shop",
+            800,
+            241
+          ],
+          [
+            "shop",
+            962,
+            241
+          ],
+          [
+            "shop",
+            1124,
+            241
+          ],
+          [
+            "shop",
+            1286,
+            241
+          ],
+          [
+            "board",
+            320,
+            494
+          ],
+          [
+            "board",
+            480,
+            494
+          ],
+          [
+            "board",
+            640,
+            494
+          ],
+          [
+            "board",
+            800,
+            494
+          ],
+          [
+            "board",
+            960,
+            494
+          ],
+          [
+            "board",
+            1120,
+            494
+          ],
+          [
+            "board",
+            1280,
+            494
+          ],
+          [
+            "hand",
+            709,
+            768
+          ],
+          [
+            "hand",
+            848,
+            766
+          ],
+          [
+            "hand",
+            987,
+            768
+          ]
+        ],
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "c013af0fb13c926911a53caca768fd603ccd6035a93c18de5171d4c00208cbd2"
+      },
+      {
+        "key": "discover",
+        "sourceGame": "MT-2322",
+        "round": 10,
+        "place": "shop",
+        "dialog": "discover",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "a6d06b5aa8d71275edd27f81be6c407130cbbb2f3cdf9a13abb185de86361880"
+      },
+      {
+        "key": "draft",
+        "sourceGame": "MT-3635",
+        "round": 0,
+        "place": "draft",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "ef15f4fe98c82bd5690db41cbc5b6ea1ac946f8607a2a267bba45b05ac5f8ca8"
+      },
+      {
+        "key": "exercise",
+        "place": "home",
+        "dialog": "rehearse",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "c13f11a6db3eafd9d1c239aea9d3c5dbc4117a6a70d53f90da59422b64ac811d"
+      },
+      {
+        "key": "gate",
+        "sourceGame": "MT-3635",
+        "round": 1,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "479c94445a29e386ef9ee81fad9b6c2f22de26dcbb950732907a2503dae09722"
+      },
+      {
+        "key": "home",
+        "place": "home",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "d53662dcace9da90f6d158b2355ca0f840c23b57adb4f4d37f993f22cbd4866a"
+      },
+      {
+        "key": "intro",
+        "round": 0,
+        "place": "story",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 1.27,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "cca2dbe07bd9bc4bcc5228f65ed520ca5d3da1865e173950a426e16259853465"
+      },
+      {
+        "key": "lesson",
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "6467e0707c4ad6394dac5baaf03ff7f1cc2f952153165d743187beff944b9713"
+      },
+      {
+        "key": "lunch",
+        "round": 3,
+        "place": "story",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 1.42,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "08eba3884bf945e99a3632ca1a8fb4510a3ee90be17ded89eca28ac6fee6005d"
+      },
+      {
+        "key": "manual",
+        "sourceGame": "MT-3635",
+        "round": 3,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "0177beb729cfd74f86aadffc27f87bd10a015789826d033697aa02c15a2becf6"
+      },
+      {
+        "key": "merge",
+        "sourceGame": "MT-2322",
+        "round": 10,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "49580f794143522ab822bec8258b70ad73ce8a5ddbc92b37f9f6daee479f60d3"
+      },
+      {
+        "key": "mirror",
+        "sourceGame": "MT-4464",
+        "round": 15,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "d4f07b16118c6967a5143a42a1e3172d7b80752e43244c79040e648fbc267e5d"
+      },
+      {
+        "key": "one",
+        "sourceGame": "MT-4464",
+        "round": 11,
+        "place": "battle",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 24.86,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "d9e1084fb6948ad64e42f8020bd2dea997095988cc90f10baca015861c5f12cb"
+      },
+      {
+        "key": "photo",
+        "sourceGame": "MT-3433",
+        "round": 17,
+        "place": "battle",
+        "dialog": "",
+        "photo": true,
+        "mode": 0,
+        "seconds": 5.862,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "2254dfa60b1ebff379098f9f6eda95142ab2f5b52be0b7bbb0dc8fcfa2f018be"
+      },
+      {
+        "key": "rebirth",
+        "sourceGame": "MT-2322",
+        "round": 10,
+        "place": "battle",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 17.784,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "7f93b25668c5e683f3919f81f5ab18562be9d6dcd02f5ac164a127379d4b38d8"
+      },
+      {
+        "key": "record",
+        "sourceGame": "MT-4464",
+        "round": 16,
+        "place": "home",
+        "dialog": "records",
+        "photo": false,
+        "mode": 1,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "105f120a0786c003222b92b173b0eb2388e7a44a528cd2add8e611b6f7cfbf3d"
+      },
+      {
+        "key": "result",
+        "sourceGame": "MT-4464",
+        "round": 16,
+        "place": "battle",
+        "dialog": "outcome",
+        "photo": false,
+        "mode": 0,
+        "seconds": 23.81,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "adcffc3a22738f434566be794e225c822c0d1b557ea7b5ad16f585415d78fd42"
+      },
+      {
+        "key": "route",
+        "round": 4,
+        "place": "story",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 1.26,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "4cf91b5f5961b1693c19985b8e66d9b26ad97b49873ef2e391039e20de259626"
+      },
+      {
+        "key": "scout",
+        "sourceGame": "MT-3433",
+        "round": 11,
+        "place": "shop",
+        "dialog": "scout",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "5dfe2656f5856fcae2c7a742e5650aa75e14844769fd6439e38225835ebca8cc"
+      },
+      {
+        "key": "settings",
+        "place": "home",
+        "dialog": "settings",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "fa92141134af3f83bef3f22ebbf9d132c41fa32613ded03be362ea75116d1a1c"
+      },
+      {
+        "key": "solve",
+        "round": 0,
+        "place": "story",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 1.35,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "d41b17f919168df6128ac6ded5f3fb964c59841bffd8e2bf0a85ebf943a4e91e"
+      },
+      {
+        "key": "spark",
+        "sourceGame": "MT-3272",
+        "round": 12,
+        "place": "battle",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 2.326,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "2e33882c7d6d4142a2146cd85103ec0d1df78bcea607888fb7d662deff144fda"
+      },
+      {
+        "key": "split",
+        "place": "home",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "aa3f81b1453df0e92c430b39aee1227a5b937323050f258ae48dd39416de8a96"
+      },
+      {
+        "key": "stub",
+        "round": 0,
+        "place": "story",
+        "dialog": "",
+        "photo": false,
+        "mode": 1,
+        "seconds": 1.39,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "9d76cf10999660bce441dbf61dd193b8e4a79fa5936fa83252ff31115bcec2c2"
+      },
+      {
+        "key": "tale",
+        "place": "home",
+        "dialog": "library",
+        "photo": false,
+        "mode": 1,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "0cb9e2715878cafb4ba7690e50849878ed52276e8a6d90b0ac2fa8a6b98305eb"
+      },
+      {
+        "key": "tickets",
+        "round": 0,
+        "place": "story",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 1.39,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "b7015a6426d7f289462124176d516100978731814855b5f2c5eab163c3337a52"
+      },
+      {
+        "key": "tiger",
+        "round": 0,
+        "place": "story",
+        "dialog": "",
+        "photo": false,
+        "mode": 1,
+        "seconds": 1.32,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "5a8c232255ce40271f33885f3add1fa900ec51b4740293621471f8b007c0646b"
+      },
+      {
+        "key": "trailer",
+        "sourceGame": "MT-3433",
+        "round": 17,
+        "place": "battle",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 5.888,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "e05d030a24e4be3aec24aff10d3f25246e11d75389130ef59c82a5550c536de4"
+      },
+      {
+        "key": "trial",
+        "round": 0,
+        "place": "story",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 1.29,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "1675bdd6c373cce576023b85fd3023fad7b3737d752b4b38af2db5a24ede74a5"
+      },
+      {
+        "key": "twins",
+        "sourceGame": "MT-4464",
+        "round": 16,
+        "place": "battle",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 21.319,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "9ed3dee2aaed7dd925ab29bd6eb20d11035581093ebe7019c6d898aab631ab32"
+      },
+      {
+        "key": "venue0",
+        "sourceGame": "MT-3635",
+        "round": 1,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "8e5fb1698a48a27f6491aa2d85e8444adc311aea97a96ab1f8c2bad3248c0e14"
+      },
+      {
+        "key": "venue1",
+        "sourceGame": "MT-3272",
+        "round": 1,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "efdc687f3b85cabb7318af752189e29bbc0cb30137a0ae6627c6e3b48f5fe891"
+      },
+      {
+        "key": "venue2",
+        "sourceGame": "MT-3762",
+        "round": 1,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "af1c95ba9fae47c4e4793f9ab2c39c47f23c624019769d27214ab3985482a5d9"
+      },
+      {
+        "key": "venue3",
+        "sourceGame": "MT-2322",
+        "round": 1,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "88652b2ef1a85a3eb24e589089fcfedad48076d70ed8ef25598468a75212d71d"
+      },
+      {
+        "key": "venue4",
+        "sourceGame": "MT-3433",
+        "round": 1,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "681985c1f3123e620cba56a42f514e42f32578120e816708460140a08aec5e97"
+      },
+      {
+        "key": "venue5",
+        "sourceGame": "MT-4464",
+        "round": 1,
+        "place": "shop",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "afb7cf0fca608d8a556f650618a26644d364734d9400381b5e68b3321d73357f"
+      },
+      {
+        "key": "versus",
+        "sourceGame": "MT-3635",
+        "round": 8,
+        "place": "battle",
+        "dialog": "",
+        "photo": false,
+        "mode": 0,
+        "seconds": 0.67,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "7bf634a2736ba002b71b859a06a11b033f1cc0ad82893a6bcd63edcbb2be399d"
+      },
+      {
+        "key": "visor",
+        "place": "home",
+        "dialog": "",
+        "photo": false,
+        "mode": 1,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "9e13add8ef28e2306c388b6b8e02bddfb4c402be3ed4da260618a993612a5dfe"
+      },
+      {
+        "key": "wall",
+        "place": "home",
+        "dialog": "library",
+        "photo": false,
+        "mode": 1,
+        "source": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+        "sha256": "0ac580dc9491e4a3c63660bd6d881698d9a8d90ebe2dc03dc74418390aa455bc"
+      }
+    ]
+  },
+  "posters": [
+    {
+      "file": "MidnightTavern_zh_4K.jpg",
+      "sha256": "40abee25adc4d9968aba6ee256fbfa63fb01c28225f861520b68b20f298c0c3b",
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "file": "MidnightTavern_en_4K.jpg",
+      "sha256": "74ce69278b87959840fa08bc931c451336bcbd68ca78cb9c15d17129f8bab82b",
+      "width": 3840,
+      "height": 2160
+    },
+    {
+      "file": "MidnightTavern_zh_Vertical_4K.jpg",
+      "sha256": "b5eb7156f72e5c520fb5a005c4d498394d3597fe3268ebb324efdffdb739e1ba",
+      "width": 2160,
+      "height": 3840
+    },
+    {
+      "file": "MidnightTavern_en_Vertical_4K.jpg",
+      "sha256": "7589f01df8a2f708d3b1c1a94580acf20c13b7dce960d19d8ae80f3b17b4e14c",
+      "width": 2160,
+      "height": 3840
+    }
+  ]
+}

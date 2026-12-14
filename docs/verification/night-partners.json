@@ -1,0 +1,213 @@
+{
+  "file": "MidnightTavern_NightPartners.mp4",
+  "sha256": "fdf4590b9fca391b19dd38a5d43744ca5741a980af3586f3ffe468c92764e055",
+  "bytes": 65376896,
+  "game": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+  "capture": "f4b94870468ef709e043b778ee728e6fd1936b70ea6c69cc5e624ecb5456bb29",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "frames": 1440,
+  "seconds": 24,
+  "fps": 60,
+  "colorspace": "BT.709",
+  "chapters": [
+    "绢羽 · Kinu",
+    "一张车票 · Tickets",
+    "橘猫店长 · Boss Cat",
+    "焰尾 · Firetrail",
+    "破盾 · Shatter",
+    "末班车 · Last train",
+    "零时酒馆 · Midnight Tavern"
+  ],
+  "subtitles": 10,
+  "srt": "4f03b129013e875751bc905d8c89918e8f8ae1285dc7f415d286331b5bdc3e42",
+  "medianBrightness": 85.72,
+  "meanFrameChange": 7.374,
+  "longestFreeze": 0,
+  "audioFrames": 1152000,
+  "loudness": -14.6,
+  "lra": 3.5,
+  "truePeak": -2.3,
+  "correlation": 0.635,
+  "mixCorrelation": 0.999,
+  "artist": "制作人 · 总设计 汤凯华 / Producer & Lead Designer · Kaihua Tang | Midnight Tavern · GPT-6.3-Astra",
+  "gameSounds": 40,
+  "counterSounds": 14,
+  "shots": [
+    {
+      "shot": "signal",
+      "size": [
+        900,
+        1600
+      ],
+      "stage": "home",
+      "duel": null,
+      "webgl": true,
+      "first": 0,
+      "last": 359,
+      "triggers": {
+        "pilotBlink": [
+          16,
+          350
+        ],
+        "visor": [
+          156,
+          359
+        ],
+        "catBlink": [
+          258,
+          290
+        ],
+        "flip": [
+          352,
+          359
+        ]
+      },
+      "triangles": 104992
+    },
+    {
+      "shot": "tickets",
+      "size": [
+        900,
+        1600
+      ],
+      "stage": "home",
+      "duel": null,
+      "webgl": true,
+      "first": 360,
+      "last": 479,
+      "triggers": {
+        "flip": [
+          21,
+          55
+        ]
+      },
+      "triangles": 99408
+    },
+    {
+      "shot": "hands",
+      "size": [
+        900,
+        1600
+      ],
+      "stage": "home",
+      "duel": null,
+      "webgl": true,
+      "first": 480,
+      "last": 959,
+      "triggers": {
+        "catBlink": [
+          81,
+          418
+        ],
+        "pilotBlink": [
+          176,
+          220
+        ],
+        "iris": [
+          212,
+          408
+        ],
+        "arms": [
+          227,
+          402
+        ],
+        "snare": [
+          252,
+          392
+        ],
+        "coil": [
+          270,
+          374
+        ],
+        "tug": [
+          359,
+          374
+        ],
+        "visor": [
+          371,
+          429
+        ],
+        "rescue": [
+          372,
+          400
+        ],
+        "released": [
+          426,
+          479
+        ],
+        "flip": [
+          432,
+          433
+        ],
+        "carry": [
+          436,
+          478
+        ]
+      },
+      "triangles": 98948
+    },
+    {
+      "shot": "fire",
+      "size": [
+        900,
+        1600
+      ],
+      "stage": "battle",
+      "seed": "MT-3433",
+      "round": 17,
+      "duel": 988600794,
+      "webgl": true,
+      "first": 960,
+      "last": 1079,
+      "triggers": {
+        "clash": 16
+      },
+      "triangles": 160921
+    },
+    {
+      "shot": "shield",
+      "size": [
+        900,
+        1600
+      ],
+      "stage": "battle",
+      "seed": "MT-3272",
+      "round": 12,
+      "duel": 637971600,
+      "webgl": true,
+      "first": 1080,
+      "last": 1199,
+      "triggers": {
+        "clash": 4
+      },
+      "triangles": 116936
+    },
+    {
+      "shot": "depart",
+      "size": [
+        900,
+        1600
+      ],
+      "stage": "home",
+      "duel": null,
+      "webgl": true,
+      "first": 1200,
+      "last": 1439,
+      "triggers": {
+        "visor": [
+          29,
+          239
+        ],
+        "pilotBlink": [
+          31,
+          236
+        ],
+        "credit": "制作人 · 总设计 汤凯华"
+      },
+      "triangles": 108280
+    }
+  ]
+}

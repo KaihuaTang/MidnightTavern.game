@@ -1,0 +1,122 @@
+[
+  {
+    "venue": 0,
+    "table": [
+      "零时天台",
+      "Midnight Roof"
+    ],
+    "seed": "MT-3635",
+    "hero": [
+      "橘猫店长",
+      "Boss Cat"
+    ],
+    "rounds": 15,
+    "triples": 2,
+    "clashes": 52,
+    "hits": 554,
+    "effects": 1973,
+    "file": "MidnightTavern-1-Roof-BossCat.json",
+    "bytes": 33650,
+    "sha256": "e3ca97b253e0529fa3f3040e059e8c46a37d362184724a789a54315b9025da2d"
+  },
+  {
+    "venue": 1,
+    "table": [
+      "深蓝列车",
+      "Ocean Express"
+    ],
+    "seed": "MT-3272",
+    "hero": [
+      "白蛇",
+      "Lady White Snake"
+    ],
+    "rounds": 14,
+    "triples": 1,
+    "clashes": 50,
+    "hits": 512,
+    "effects": 1652,
+    "file": "MidnightTavern-2-Ocean-LadyWhiteSnake.json",
+    "bytes": 32912,
+    "sha256": "4cc37293906636e1dcc590daa27d592434179705c2754c9379a9e45215fae561"
+  },
+  {
+    "venue": 2,
+    "table": [
+      "狐火夜市",
+      "Foxfire Fair"
+    ],
+    "seed": "MT-3762",
+    "hero": [
+      "琉璃鹿",
+      "Glass Hart"
+    ],
+    "rounds": 15,
+    "triples": 2,
+    "clashes": 49,
+    "hits": 459,
+    "effects": 1687,
+    "file": "MidnightTavern-3-Fair-GlassHart.json",
+    "bytes": 31188,
+    "sha256": "23a7e2d38abde013c4e87f097a27d1dff0f333c3e35e52da3cfe0f542533b34a"
+  },
+  {
+    "venue": 3,
+    "table": [
+      "第 79 站",
+      "Station 79"
+    ],
+    "seed": "MT-2322",
+    "hero": [
+      "星港技师",
+      "Port Engineer"
+    ],
+    "rounds": 16,
+    "triples": 2,
+    "clashes": 53,
+    "hits": 560,
+    "effects": 2109,
+    "file": "MidnightTavern-4-Station-PortEngineer.json",
+    "bytes": 34544,
+    "sha256": "0a78154e05d3b408c6329a825c74741447beb5458d7c490b184d1e1113df6db5"
+  },
+  {
+    "venue": 4,
+    "table": [
+      "星落庭院",
+      "Starlit Court"
+    ],
+    "seed": "MT-3433",
+    "hero": [
+      "赤霞龙君",
+      "Crimson Long"
+    ],
+    "rounds": 17,
+    "triples": 3,
+    "clashes": 51,
+    "hits": 452,
+    "effects": 1629,
+    "file": "MidnightTavern-5-Court-CrimsonLong.json",
+    "bytes": 32163,
+    "sha256": "a89a24dbe68355a712c90564f884138225169ca30586eaea4df4b01e4def2f6e"
+  },
+  {
+    "venue": 5,
+    "table": [
+      "熔金王座",
+      "Gilded Throne"
+    ],
+    "seed": "MT-4464",
+    "hero": [
+      "轰鸣号手",
+      "Roarbugle"
+    ],
+    "rounds": 16,
+    "triples": 2,
+    "clashes": 53,
+    "hits": 509,
+    "effects": 1740,
+    "file": "MidnightTavern-6-Throne-Roarbugle.json",
+    "bytes": 34042,
+    "sha256": "4cef33fbce855e737db1cffbe5010c1c6a0bb7813dbacc02307dbae9566f4f24"
+  }
+]

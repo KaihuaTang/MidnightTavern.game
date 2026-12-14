@@ -1,0 +1,12 @@
+# Optional. The browser game and npm build --keep-fonts use no Python modules.
+# Production environment was Python 3.12 on Linux.
+av==19.1.0
+brotli==1.2.1
+fonttools==4.69.1
+imageio-ffmpeg==0.8.2
+numpy==2.5.5
+pikepdf==10.18.4
+pypdf==7.3.1
+scipy==1.18.1
+soundfile==0.14.0
+

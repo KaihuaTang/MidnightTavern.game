@@ -1,0 +1,112 @@
+{
+  "file": "MidnightTavern_Counter.mp4",
+  "sha256": "7884d17930da955bdd4d9d330ea74e917b4fcb1c81ca92d521a654b4526ce1a6",
+  "bytes": 34890104,
+  "game": "7353f09ecd521f9bf08e83f725a5350bf4ae12b4ea121056521f50859619db28",
+  "capture": "630bd82604d9ce4d4a3b37e0581e06cabd261a514378aeebf04968e6259cf256",
+  "setup": {
+    "webgl": true,
+    "scale": 1,
+    "width": 1600,
+    "height": 900,
+    "dpr": 1.2000000476837158
+  },
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "frames": 1200,
+  "seconds": 20,
+  "fps": 60,
+  "colorspace": "BT.709",
+  "subtitles": 7,
+  "srt": "d3916d2a42e5540e02d60c8d4821dc7f8d79113b445bc0ea949b77cac3c34668",
+  "medianBrightness": 64.11,
+  "meanFrameChange": 1.097,
+  "longestFreeze": 0,
+  "audioFrames": 960000,
+  "loudness": -15.5,
+  "lra": 2.2,
+  "truePeak": -2.1,
+  "correlation": 0.805,
+  "mixCorrelation": 0.9994,
+  "artist": "制作人 · 总设计 汤凯华 / Producer & Lead Designer · Kaihua Tang | Midnight Tavern · GPT-6.3-Astra",
+  "gameSounds": 29,
+  "counterSounds": 17,
+  "triggers": {
+    "glint": [
+      82,
+      1199
+    ],
+    "flip": [
+      84,
+      1101
+    ],
+    "drag": [
+      217,
+      246
+    ],
+    "visor": [
+      355,
+      429
+    ],
+    "captured": [
+      529,
+      936
+    ],
+    "open": [
+      559,
+      920
+    ],
+    "allEight": [
+      564,
+      918
+    ],
+    "tug": [
+      900,
+      922
+    ],
+    "resistance": [
+      904,
+      917
+    ],
+    "guard": [
+      917,
+      944
+    ],
+    "letGo": [
+      979,
+      1199
+    ],
+    "newSpread": [
+      1079,
+      1199
+    ]
+  },
+  "buttons": [
+    [
+      "down",
+      3.26
+    ],
+    [
+      "up",
+      4.11
+    ],
+    [
+      "down",
+      15
+    ],
+    [
+      "up",
+      15.38
+    ],
+    [
+      "down",
+      17.83
+    ],
+    [
+      "up",
+      17.97
+    ]
+  ]
+}

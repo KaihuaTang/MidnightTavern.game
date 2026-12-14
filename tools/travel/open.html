@@ -1,0 +1,88 @@
+<style>
+#mt-help{box-sizing:border-box;background:#17171b;color:#fff7e8;border:1px solid #51443a;border-top:3px solid #ef4232;
+ width:min(92vw,480px);max-height:92vh;padding:clamp(18px,4vw,36px);font:16px/1.65 system-ui,sans-serif}
+#mt-help::backdrop{background:#08080af2}
+#mt-help small{color:#fb6954;letter-spacing:.16em}
+#mt-help h2{font-weight:700;font-size:21px;line-height:1.4;margin:10px 0}
+#mt-help p{margin:12px 0}
+#mt-help [lang=en]{color:#c8c7c4;font-size:15px}
+#mt-help code{display:block;color:#ffd491;overflow-wrap:anywhere;font-size:14px}
+#mt-help button{margin-top:18px;background:#ce3020;border:none;color:white;padding:10px 24px;cursor:pointer;font:700 16px system-ui}
+#mt-help button[hidden]{display:none}
+#mt-help button:last-child{background:#383433}
+</style>
+<script>
+// Resource Timing omits file: requests on several engines. Capture successful
+// stylesheet, preload and script loads before the dynamic scripts remove
+// themselves. A preload and the matching script only advance the dial once.
+;(()=>{
+ const base=new URL('./assets/',document.baseURI).href
+ const files=new Set()
+ const count=25 // styles × 2, code × 2, fonts × 7, artwork × 14
+ let last=-1
+ function loaded({target}){
+   const url=target.tagName==='LINK'?target.href:target.tagName==='SCRIPT'?target.src:null
+   if(url?.startsWith(base)){
+     files.add(url)
+     paint()
+   }
+ }
+ function paint(){
+    const boot=document.getElementById('boot'),label=boot?.querySelector('.mt-arriving b')
+    if(label){
+       let ready=files.size
+       // The game only adds a face to the document after decoding it.
+       document.fonts?.forEach(face=>{if(face.status==='loaded')ready++})
+       ready=Math.min(count,ready)
+       if(ready!==last){
+          boot.style.setProperty('--loaded',ready/count)
+          label.textContent=String(ready).padStart(2,'0')+' / '+count
+          last=ready
+       }
+       return ready<count&&!document.querySelector('#mt-help[open]')
+    }
+ }
+ function update(){
+    if(paint())requestAnimationFrame(update)
+    else document.removeEventListener('load',loaded,true)
+ }
+ document.addEventListener('load',loaded,true)
+ document.addEventListener('DOMContentLoaded',update,{once:true})
+})()
+function mtMissing(path,canClose=false){
+ const show=()=>{
+   const box=document.getElementById('mt-help')
+   if(box.open&&(box.lastElementChild.hidden||canClose))return
+   box.querySelector('code').textContent=path
+   box.lastElementChild.hidden=!canClose
+   if(!box.open)box.showModal()
+ }
+ if(document.getElementById('mt-help'))show()
+ else document.addEventListener('DOMContentLoaded',show,{once:true})
+}
+</script>
+<link rel="stylesheet" href="./assets/game.css" onerror="mtMissing(this.getAttribute('href'))">
+<link rel="stylesheet" href="./assets/projector.css" onerror="mtMissing(this.getAttribute('href'))">
+<link rel="preload" href="./assets/game.js" as="script">
+<link rel="preload" href="./assets/art/foyer/concourse.webp" as="image">
+<!--body-->
+<dialog id="mt-help" aria-labelledby="mt-title" onkeydown="event.stopPropagation()" oncancel="if(this.lastElementChild.hidden)event.preventDefault()">
+ <small>零时酒馆 · MIDNIGHT TAVERN</small>
+ <h2 id="mt-title">游戏资源未能加载<br><span lang="en">Game files unavailable</span></h2>
+ <code></code>
+ <p>请完整解压游戏，把 <b>MidnightTavern.html</b> 和它配套的 <b>assets</b> 文件夹放在同一目录，再点重试。</p>
+ <p lang="en">Extract the whole game. Keep <b>MidnightTavern.html</b> and its matching <b>assets</b> folder together, then try again.</p>
+ <button autofocus type="button" onclick="location.reload()">重试 · Retry</button>
+ <button type="button" onclick="this.parentElement.close()" hidden>关闭 · Close</button>
+</dialog>
+<noscript><style>#boot{display:none}</style>请启用 JavaScript 后重新打开游戏。 Enable JavaScript and reload the game.</noscript>
+<script src="./assets/routes.js" onerror="mtMissing(this.getAttribute('src'))"></script>
+<script>
+if(!globalThis.__MIDNIGHT_ROUTES__)mtMissing('./assets/routes.js')
+else{
+ const script=document.createElement('script')
+ script.src='./assets/game.js'
+ script.onerror=script.onload=()=>{if(!window.midnight||!window.__MIDNIGHT_ASSETS__)mtMissing('./assets/game.js')}
+ document.body.append(script)
+}
+</script>

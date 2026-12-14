@@ -1,0 +1,162 @@
+零时酒馆 3.1.0    /    MIDNIGHT TAVERN    ·    STATION 79
+════════════════════════════════════════════════════════
+中文在前。English follows below.
+
+离线入座
+  1. 完整解压玩家包，打开 MidnightTavern 文件夹，双击 MidnightTavern.html。
+     选集里的游戏也在同名文件夹中。移动游戏时，请复制整个 MidnightTavern
+     文件夹。入口 HTML 必须与配套的 assets 文件夹放在一起。
+  2. 推荐使用开启硬件加速的桌面浏览器。右上角可切换中英文，点击或按键
+     开启声音。若提示资源未能加载，请重新完整解压到新文件夹，再打开游戏。
+  3. 进度保存在浏览器里。移动游戏、换浏览器或清理数据前，请先在原位置
+     打开「设置 → 保存全部进度」，保管下载的 JSON 文件。
+
+第一晚
+  · 点「新手教学」，选琉璃鹿，跟着亮框打四场。教学与常规局分开存档。
+  · 选「开始对局」，从四位英雄里挑一位，与七位电脑对手争第一。场地随机，
+    选英雄时点场地名，可改选六处场地中的任意一处。
+  · 每局开放十二族中的五族，另有中立牌。招募不限时。3 金买随从，1 金刷新，
+    冻结免费。买到手再上场，横拖调位，拖向酒馆出售。场上限七位，手牌十张。
+  · 酒馆里蓝色「对子」表示你已有一张同名普通随从。金色「可三连」表示已有
+    两张。手牌和场上的普通随从一起算。买下第三张，三张会合成一张金卡回手。
+    金卡上场后带星标。首次打出时，发现高于酒馆一级的随从，最高六星。
+  · 开战后自动交手。随从多的一方先攻，同数随机。双方轮流从左往右出手。
+    把要先行动的放在左边，留心相邻随从的效果。最后留下的英雄获胜。
+
+十二条线，最后一班车
+  · 零点，十二个世界共用一个站名。在「剧情模式」里，替旅客打完家乡的一手牌，
+    让列车认出他们要去的地方。收齐十二张票根，读读旅客在回执背面写给白姨的话。
+    你的选择会带来四种结局。
+  · 想重温某一站，点地图上已到过的站点，当前行程会保留。要从序幕重新开始，
+    在剧情地图选「再起前程」。确认后会清空剧情票根、选择、结局和未完的剧情
+    手牌。常规局、教学、练习、战绩、收藏与设置都保留。确认前可先保存全部进度。
+  · 单练一个种族，去「玩法指南 → 种族搭配 → 试一手」。查金色效果，打开「图鉴」。
+    手册第 11–16 页介绍十二族的拿手好戏。
+
+带走进度
+  · 「设置 → 保存全部进度」下载的 JSON 包含常规局、教学、剧情、练习、
+    战绩、现存回放、收藏和设置。复制游戏文件夹时，请另带这份 JSON。
+  · 在新位置选择「设置 → 加载全部进度」，选中 JSON，核对时间、对局和票根。
+    「确认加载」会替换当前浏览器里本游戏的进度和设置。想保留原进度，可先另存。
+    若浏览器无法保存而选择「仅本次加载」，请在刷新或关闭前再次保存全部进度。
+
+接过宣传片里的牌
+  · 打开 Extras/MidnightTavern_PlayTheTurn.html，每题试三种打法。六题分别取自
+    宣传片的六局实战。也可下载招募开始或开战前的单局存档，回游戏接着打。
+  · 先备份进度，再用「设置 → 单局存档 → 导入」打开练习存档。确认导入会替换
+    正在玩的常规局。可导入第 2 版单局存档。要继续第 1 版的存档，请保留旧游戏。
+  · 同样操作导入 Replays 里的已结束比赛，正在玩的对局会保留。在「战绩与回放」
+    可回看任意一轮的任一桌。第 6 局第 11 回合只剩 2 血，看看最后五场。
+
+车站里的小机关
+  · 在门厅按 B 唤醒橘猫店长，按 N 呼叫绢羽。悬停翻牌，点击固定，拖动倾斜。
+    按 1、2、3 选牌，H 或左右键换组。
+  · 招募时按 R 刷新，F 冻结，U 升级，C 查图鉴，G 查指南，空格开战。
+  · 战斗中空格暂停，左右键逐步回看，S 调速，L 看战报，P 拍摄。V 切换平稳、
+    特写和固定镜头。震屏默认关闭，B 在关闭和轻微之间切换。
+  · 画面卡顿时可关闭「光线追踪 · 反射」，或选「流畅」。对运动敏感时，
+    可用「固定」镜头并开启「减少动态」。
+
+放映室
+  · 主页左下角的放映机和红皮书可打开宣传片与双语说明书。原件在
+    assets/exhibit/MidnightTavern_Trailer.mp4 和 assets/exhibit/MidnightTavern_Manual.pdf。
+  · Extras/MidnightTavern_NightPartners.mp4 是 24 秒竖屏短片《夜班搭档》。
+  · Extras/MidnightTavern_Counter.mp4 是 20 秒《柜台实录》，展示拖牌和解围。
+    三支片子都有双语字幕。Subtitles 另附字幕文件，Posters 收录中英文横竖海报。
+  · 玩家包文件的校验值见 SHA256SUMS.txt。若拿到的是源码包，请先按
+    README.zh-CN.md 构建，再打开 dist/MidnightTavern/MidnightTavern.html。
+
+制作人兼总设计　汤凯华 Kaihua Tang    ·    实现　GPT-6.3-Astra
+本作是非商业同人项目，改编自《断环协议》和 SCP Wiki。游戏创作及改编内容按
+CC BY-SA 3.0 共享。第三方软件、字体与采样沿用各自许可。详见 LICENSE 和 docs/licenses/。
+
+────────────────────────────────────────────────────────
+
+Play offline
+  1. Extract the entire player ZIP. Open the MidnightTavern folder and double-click
+     MidnightTavern.html. The collection uses the same folder. To move the game,
+     copy the whole MidnightTavern folder. Keep the HTML beside its assets folder.
+  2. Use a desktop browser with graphics acceleration. Switch languages at the top
+     right. Click or press a key for sound. If files are missing, extract the ZIP
+     again into a fresh folder and open the game there.
+  3. Your browser stores your progress. Before moving the game, switching browsers
+     or clearing data, open the original game, choose Settings → Save all progress
+     and keep the downloaded JSON file.
+
+First night
+  · Choose Tutorial, pick Glass Hart and follow the highlights for four fights.
+    The tutorial has its own save slot.
+  · Choose Play, pick one of four heroes and face seven computer rivals. The venue
+    is random. Select its name during the draft to choose any of six venues.
+  · Five of twelve types are active each game, plus neutrals. Take your time.
+    Buy a minion for 3 Gold, refresh for 1 or freeze for free. Play from hand,
+    drag sideways to reorder or drag toward the tavern to sell. You have seven
+    board slots and ten hand slots.
+  · A blue Pair label in the shop means you own one matching regular minion.
+    A gold Triple label means you own two. Check both your hand and board.
+    Buy the third copy and all three combine into a gold card in your hand.
+    Play it to Discover a minion one Tier above your tavern, up to Tier 6.
+    You get this bonus once. A star marks a gold minion on the board.
+  · Combat is automatic. The larger team attacks first. Ties get a random start.
+    Teams alternate, each acting from the left. Check neighboring abilities
+    before moving anyone. The last hero standing wins.
+
+Twelve lines and one last train
+  · At midnight, twelve worlds share a stop. In Story mode, play one hand for
+    each passenger so the train can tell where home is. Collect all twelve
+    ticket stubs, read the notes left for Bai and find four endings.
+  · Revisit a stop on the map to replay it and keep your place. Choose Restart
+    story to return to the prologue. Confirming clears story stubs, choices,
+    endings and any unfinished story hand. Your matches, tutorial, drills,
+    records, favorites and settings stay intact. You can save a backup first.
+  · Learn one type in Guide → Combos → Try it. Browse Cards for gold upgrades.
+    Pages 11–16 of the manual explain all twelve specialties.
+
+Take your progress with you
+  · Settings → Save all progress downloads a JSON file with your matches,
+    tutorial, story, drills, records, available replays, favorites and settings.
+    Take that file along with the game folder.
+  · In the new location, choose Settings → Load all progress. Select the JSON
+    and check the date, matches and ticket stubs. Load progress replaces this
+    game’s progress and settings in the current browser. Save a separate copy
+    first if you want to keep them. If storage fails and you choose Load for
+    this session, save another JSON before refreshing or closing the window.
+
+Take a seat in the trailer
+  · Open Extras/MidnightTavern_PlayTheTurn.html to compare three plays in each
+    of six turns from the film. Download a turn at the start of recruiting or
+    just before combat to try your own moves in the game.
+  · Back up your progress, then use Settings → Single match → Import. Confirming
+    a turn import replaces the active regular match. Version 2 single-match
+    files still work. Keep the original game for Version 1 matches.
+  · Use the same Import button for a completed game from Replays. Your active
+    match stays intact. Watch any pairing in any round in Match history.
+    In match six, watch the last five fights after Roarbugle drops to 2 Health
+    on turn 11.
+
+Around the station
+  · Press B for Boss Cat or N for Kinu. Hover to flip a card, click to pin it
+    or drag to tilt it. Use 1–3 to select cards, H or arrow keys to deal again.
+  · While recruiting use R to refresh, F to freeze, U to upgrade, C for Cards,
+    G for the guide and Space to fight.
+  · During combat, Space pauses. Use arrows to step, S for speed, L for the log
+    and P for photo mode. V cycles Steady, Close-up and Fixed. Shake starts
+    off. B toggles Light shake.
+  · For slower hardware, try disabling Ray-traced reflections or select Light
+    graphics. Fixed camera and Reduce motion help if you’re motion-sensitive.
+
+Screening room
+  · The projector and red book at the lower left open the trailer and manual.
+    The originals are assets/exhibit/MidnightTavern_Trailer.mp4 and
+    assets/exhibit/MidnightTavern_Manual.pdf.
+  · Extras/MidnightTavern_NightPartners.mp4 is a 24-second vertical short.
+  · Extras/MidnightTavern_Counter.mp4 follows the mouse for 20 seconds.
+    All three films have bilingual captions. Subtitles holds the text versions.
+    Look in Posters for landscape and portrait artwork in both languages.
+  · SHA256SUMS.txt lists checksums for the player pack. For a source copy,
+    follow README.md to build, then open dist/MidnightTavern/MidnightTavern.html.
+
+Producer and lead designer    Kaihua Tang 汤凯华    ·    Implementation    GPT-6.3-Astra
+Midnight Tavern is a noncommercial fan project based on RINGFALL and the SCP Wiki.
+The game’s original and adapted work is shared under CC BY-SA 3.0. Third-party
+software, fonts and samples retain their own licenses. See LICENSE and docs/licenses/.

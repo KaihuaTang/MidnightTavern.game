@@ -1,0 +1,83 @@
+/* Film overlays, composited at capture time. Camera movement is in the game. */
+#festival-cut{position:fixed;left:0;top:0;width:1600px;height:900px;font-family:Inter,Noto,Festival,sans-serif;z-index:2000;transform-origin:top left;overflow:hidden;color:#fff7e8;pointer-events:none}
+#festival-cut *{box-sizing:border-box;position:absolute;left:0;top:0}
+#festival-cut>.mat{inset:0}
+#toast{display:none}
+body[data-clean="on"] #stage :is(#hud,#view,#modals,#hover,#guidance,#photo){display:none!important}
+body[data-mode="home"] #stage :is(#view,#hud,#hover,#modals){display:none!important}
+body:is([data-key="pilot"],[data-key="owner"]) #stage.home #vista{inset:-174px -366px;background-size:cover;background-position:center}
+body[data-mode="draft"] .draft-desk,body[data-mode="draft"] #hud,body[data-mode="draft"] .bar-left{opacity:0}
+body[data-key="trophy"] .round-outcome{transition:none}
+body[data-mode="shop"] .pick-bottom{opacity:0}
+body[data-mode="battle"] #hud .top-right,body[data-mode="battle"] #hud .bar-right{opacity:0}
+body[data-mode="shop"] .reward{transition:none}
+body[data-mode="shop"] .reward.film-hot .peek-art img{transition:none;transform:scale(calc(1 + var(--pull,0) * .064))}
+body .reward.film-hot .pick-footer{color:#311100;background:linear-gradient(107deg,#ff9d44,#ffe899,#ffb13a)}
+body .reward.film-hot .pick-footer kbd{border-color:#7030069f}
+#festival-cut .vignette{background:linear-gradient(transparent 74%,#00091655),radial-gradient(ellipse farthest-corner at center,transparent 51%,#0c0c1733 78%,#000615ac)}
+#festival-cut .black-bar{box-shadow:inset 0 15px #020408,inset 0 -15px #020408}
+#festival-cut .subs{inset:auto 0 0;height:202px;background:linear-gradient(transparent 0%,#0309108a 38%,#040714c4 82%,#030815b3);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:46px;filter:drop-shadow(0 3px 5px #01010666)}
+#festival-cut .subs>*,#festival-cut .here *,#festival-cut .logo-note *,#festival-cut .credits *{position:static;white-space:nowrap}
+#festival-cut .subs .s-zh{font:900 32px/1.36 Festival,Noto,sans-serif;letter-spacing:1.45px;text-shadow:0 3px 3px #030611,0 1px 13px #050d17,-1px -1px 1px #04081290}
+#festival-cut .subs .s-en{font:670 23px/1.45 Inter,sans-serif;letter-spacing:.01em;color:#ffd6a7;text-shadow:0 2px 4px #000,0 0 12px #070917}
+#festival-cut .subs.left{align-items:flex-start;text-align:left;padding-left:107px;background:radial-gradient(ellipse farthest-side at 18% 80%,#020617ef 0%,#020817cc 28%,transparent 90%);width:870px}
+#festival-cut .subs.left:before{content:"";height:65px;width:4px;display:block;background:#ff3f2c;position:absolute;left:81px;bottom:52px;box-shadow:0 0 15px #ff641a}
+#festival-cut .credits{inset:auto 0 0;background:linear-gradient(transparent,#050d1de3 37%,#020712fa);height:325px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;padding-bottom:56px}
+#festival-cut .credits b{font:600 21px/1.4 Inter,Festival,sans-serif;letter-spacing:.45px;color:#ffda96}
+#festival-cut .credits span{font:500 17px/1.35 Inter,Festival,sans-serif;color:#f0e3d4}
+#festival-cut .credits small{font:500 14.5px/1.3 Mono,Festival,sans-serif;color:#e2dccc}
+#festival-cut .cut-spark{inset:0;background:radial-gradient(ellipse at 50% 48%,#fffdf1 15%,#ffad51a6 55%,#ff661115);mix-blend-mode:screen}
+#festival-cut .cut-night{background:#020610}
+#festival-cut .cut-out{background:#000}
+#festival-cut .cut-flare{width:1550px;left:-100px;top:443px;height:54px;background:radial-gradient(ellipse closest-side,#ffeecc 2%,#ffa627b6 18%,#f86b1200);mix-blend-mode:screen;filter:blur(2px)}
+#festival-cut .cut-flare:after{content:"";position:absolute;top:20px;left:45%;height:3px;width:67%;background:linear-gradient(90deg,transparent,#ffdeae,transparent)}
+body[data-mode="battle"] :is(.shot-launch,.transport,.live-cue){opacity:0}
+body[data-mode="battle"] .bar-right,body[data-mode="shop"] .bar-right{display:none}
+body[data-mode="story"] :is(#hud,.st-caption,.st-tap,.st-titles,.st-toolbar,.st-top,.st-bar,.st-locale),body[data-mode="gate"] .gate-tip{display:none}
+body[data-plate="only"] :is(.st-script,.st-mask),body[data-plate="prop"] .st-mask{display:none}
+body[data-key="wish"] .st-guest{transform:translateY(36px)}
+body[data-key="trophy"] .round-outcome .result-buttons{visibility:hidden}
+body[data-key="puzzle"] .st-hand footer{visibility:hidden}
+body[data-key="breath"] #stage{visibility:hidden}
+body .reward.film-hot{border-color:#ffe4a9;box-shadow:0 0 0 4px #ffb64e,0 0 54px #fa6d069c;translate:0 calc(-11px * var(--pull,0));scale:calc(1 + .046 * var(--pull,0))}
+#festival-cut .black-bar{box-shadow:inset 0 13px #030406,inset 0 -13px #030406}
+#festival-cut .ink{background:#08101c;mix-blend-mode:color}
+#festival-cut .subs{padding-bottom:38px}
+#festival-cut .subs.left{padding-bottom:45px}
+#festival-cut .s-en{font-family:Inter,"Barlow Condensed",sans-serif}
+#festival-cut .here,#festival-cut .platform,#festival-cut .logo-note{
+  display:flex;flex-direction:column;align-items:flex-start;gap:6px;left:92px;top:261px;filter:drop-shadow(0 4px 30px #090403bb)
+}
+#festival-cut .platform *,#festival-cut .quiet *{position:static}
+#festival-cut :is(.platform,.logo-note) small{display:flex;align-items:center;gap:22px;font:400 26px/1 Anton,sans-serif;letter-spacing:.16em}
+#festival-cut .station-mark{display:block;width:56px;height:56px}
+#festival-cut .platform{left:140px;top:273px}
+#festival-cut .platform b{color:#ff412d;letter-spacing:4px}
+#festival-cut .platform em{font:900 114px/1.4 Festival,Noto;letter-spacing:.03em;margin:0 0 0 -4px}
+#festival-cut .platform em i{font:400 158px/1.2 Anton;color:#ff422c}
+#festival-cut .platform strong{font:400 39px/1 Anton;letter-spacing:.39em;margin-left:4px}
+#festival-cut .logo-note{left:77px;top:266px;transform-origin:24% 61%;gap:21px}
+#festival-cut .logo-note small{font-size:23px;letter-spacing:.13em}
+#festival-cut .logo-note div{font:900 124px/1.07 Festival,Noto,sans-serif;letter-spacing:-.03em;margin-left:-5px}
+#festival-cut .logo-note em{font-style:normal}
+#festival-cut .logo-note em+em{color:#ff412a}
+#festival-cut .logo-note b{font:400 34px/1 Anton;letter-spacing:.219em;display:flex;align-items:center;gap:21px}
+#festival-cut .logo-note b i{height:17px;width:116px;background:repeating-linear-gradient(-57deg,#f62f14,#f62f14 5px,transparent 5px,transparent 9px)}
+#festival-cut .reel-feature{margin:40px 0 0;letter-spacing:.062em;display:flex;align-items:center;gap:22px;font:800 19px/1.15 Inter,Festival,sans-serif}
+#festival-cut .reel-feature s{height:16px;width:2px;background:#e64229}
+#festival-cut .here{top:312px;gap:12px;isolation:isolate}
+#festival-cut .here:before{content:"";display:block;position:absolute;left:-147px;top:-324px;width:927px;height:907px;z-index:-2;background:radial-gradient(ellipse farthest-side at 2% 54%,#070807e6,#0507098a 41%,transparent 87%)}
+#festival-cut .here small{display:block;color:#0a0a0c;background:var(--dye);padding:6px 12px;font:700 18px Mono,monospace;letter-spacing:.09em}
+#festival-cut .here em{font:900 82px/1.2 Festival,Noto,sans-serif;letter-spacing:.021em}
+#festival-cut .here strong{font:400 32px/1 Anton;letter-spacing:.136em;text-transform:uppercase}
+#festival-cut .who{left:203px;top:97px;color:#fff;background:#101113d2;padding:9px 19px;border-left:6px solid #f53e22;font:700 18px Inter,Festival,sans-serif;letter-spacing:.05em}
+#festival-cut .final-glow{background:linear-gradient(90deg,#040405ef 7%,#050303bd 19%,transparent 47%)}
+#festival-cut .quiet{display:flex;align-items:center;gap:8px;left:50%;top:50%;font:400 58px/1 Anton;color:#f43c21}
+#festival-cut .quiet span{display:block;color:#fff;padding:8px 8px;background:linear-gradient(#111314 49%,#080909 50%,#27282b 55%,#1c1c1d 96%);outline:1px solid #574e49}
+#festival-cut .quiet i{height:3px;width:var(--width);background:#ff4428;margin:0 20px}
+#festival-cut .cut-blade{height:1580px;width:1900px;top:-324px;left:-125px;background:linear-gradient(90deg,transparent 14%,#e31f1700 21%,#ff6a30 24%,#ff2933 25%,#090a0bdd 25.2%,#0c0f12fd 57%,#07080af2 71%,#ed3b22 71.1%,#ff5b32 72%,transparent 83%)}
+#festival-cut .cut-blade:before{position:absolute;content:"";inset:0 28% 0 69.1%;background:repeating-linear-gradient(#090909 0 17px,transparent 17px 29px)}
+#festival-cut .cut-flare{opacity:.6}
+#festival-cut .credits b{font-size:19.4px;font-weight:790}
+#festival-cut .credits small{font-size:16px}
+

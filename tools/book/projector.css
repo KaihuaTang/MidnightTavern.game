@@ -1,0 +1,5 @@
+/* A projection screen fully covers the room. Keep the video on its own layer. */
+#modals .projector{background:#090b0d}
+#stage:has(#modals .projector)>:not(#modals){visibility:hidden}
+#reel video{isolation:isolate;contain:paint;transform:translateZ(0)}
+

@@ -1,0 +1,222 @@
+{
+  "expected": {
+    "heroes": 84,
+    "powers": 84,
+    "units": 330,
+    "spells": 78
+  },
+  "decoded": {
+    "heroes": 84,
+    "powers": 84,
+    "units": 330,
+    "spells": 78
+  },
+  "sheets": {
+    "terminal/engravers": 41,
+    "terminal/shadowshow": 41,
+    "terminal/reliquary": 41,
+    "terminal/manga": 28,
+    "terminal/clay": 32,
+    "terminal/headliners": 43,
+    "terminal/talismans": 22,
+    "terminal/incantations": 39
+  },
+  "dimensions": {
+    "units": {
+      "763x1024": 154,
+      "1086x1448": 7,
+      "760x1024": 151,
+      "760x1006": 1,
+      "760x876": 1,
+      "760x948": 1,
+      "760x912": 2,
+      "760x936": 1,
+      "760x966": 2,
+      "760x928": 1,
+      "760x920": 1,
+      "760x1000": 1,
+      "760x978": 1,
+      "1088x1445": 6
+    },
+    "heroes": {
+      "760x1024": 84
+    },
+    "powers": {
+      "618x618": 3,
+      "621x621": 79,
+      "581x581": 2
+    },
+    "spells": {
+      "760x1024": 78
+    }
+  },
+  "nativeCrops": 566,
+  "resizedIcons": 10,
+  "worstMeanRGBError": 6.241,
+  "errors": [],
+  "review": [
+    {
+      "key": "units/131.webp",
+      "axis": "y",
+      "position": 994,
+      "fraction": 0.709
+    },
+    {
+      "key": "units/131.webp",
+      "axis": "y",
+      "position": 1016,
+      "fraction": 0.7156
+    },
+    {
+      "key": "units/133.webp",
+      "axis": "y",
+      "position": 99,
+      "fraction": 0.7064
+    },
+    {
+      "key": "units/148.webp",
+      "axis": "x",
+      "position": 2,
+      "fraction": 0.5264
+    },
+    {
+      "key": "units/148.webp",
+      "axis": "y",
+      "position": 1021,
+      "fraction": 0.7908
+    },
+    {
+      "key": "units/153.webp",
+      "axis": "x",
+      "position": 758,
+      "fraction": 0.5254
+    },
+    {
+      "key": "units/155.webp",
+      "axis": "y",
+      "position": 1,
+      "fraction": 0.6197
+    },
+    {
+      "key": "units/155.webp",
+      "axis": "y",
+      "position": 1022,
+      "fraction": 0.9605
+    },
+    {
+      "key": "units/159.webp",
+      "axis": "x",
+      "position": 757,
+      "fraction": 0.4893
+    },
+    {
+      "key": "units/163.webp",
+      "axis": "x",
+      "position": 758,
+      "fraction": 0.8086
+    },
+    {
+      "key": "units/165.webp",
+      "axis": "x",
+      "position": 759,
+      "fraction": 0.46
+    },
+    {
+      "key": "units/166.webp",
+      "axis": "x",
+      "position": 1,
+      "fraction": 0.4941
+    },
+    {
+      "key": "units/166.webp",
+      "axis": "y",
+      "position": 1,
+      "fraction": 0.6066
+    },
+    {
+      "key": "units/300.webp",
+      "axis": "x",
+      "position": 758,
+      "fraction": 0.54
+    },
+    {
+      "key": "units/307.webp",
+      "axis": "x",
+      "position": 729,
+      "fraction": 0.7051
+    },
+    {
+      "key": "units/307.webp",
+      "axis": "x",
+      "position": 754,
+      "fraction": 0.4678
+    },
+    {
+      "key": "units/314.webp",
+      "axis": "x",
+      "position": 758,
+      "fraction": 0.472
+    },
+    {
+      "key": "units/329.webp",
+      "axis": "x",
+      "position": 33,
+      "fraction": 0.7244
+    },
+    {
+      "key": "spells/048.webp",
+      "axis": "x",
+      "position": 384,
+      "fraction": 0.752
+    }
+  ],
+  "exactEncodes": 576,
+  "unitTokens": 18,
+  "distinctWebP": 576,
+  "distinctRGB": 576,
+  "distinctSheets": 287,
+  "cardLedgerSHA256": "9321c1c326c2d21103001fa1ac43f4aa7ea5ef8d5f9ed20553887cfd5b215cfe",
+  "similarity": {
+    "pairs": 165600,
+    "closest": {
+      "a": "heroes/049.webp",
+      "b": "heroes/075.webp",
+      "insets": [
+        0,
+        0
+      ],
+      "mirrored": false,
+      "correlation": 0.761
+    },
+    "nearDuplicates": []
+  },
+  "blinks": {
+    "kinu": {
+      "silhouetteIoU": 0.9953,
+      "eyeDelta": [
+        74.02,
+        86.23
+      ]
+    },
+    "marmalade": {
+      "silhouetteIoU": 0.974,
+      "eyeDelta": [
+        110.48,
+        112.58
+      ]
+    }
+  },
+  "otherArtDecoded": 87,
+  "plates": {
+    "renders": 25,
+    "sources": 62,
+    "tales": 29,
+    "worstMeanRGBError": 4.141
+  },
+  "offline": {
+    "publicFiles": 729,
+    "matched": 729,
+    "art": 663,
+    "sha256": "c36f2ba6605de8ebd63951e47dec0e8d68f6590a4f7f276b2abc846e42d21238"
+  }
+}

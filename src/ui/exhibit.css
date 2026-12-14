@@ -1,0 +1,31 @@
+.exhibit{position:absolute;inset:0;pointer-events:auto;background:#090b0dfd;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:88px minmax(0,1fr) auto;animation:fade-in .18s both}
+.exhibit>header,.ex-foot{display:flex;align-items:center;gap:15px;padding:15px 42px;background:linear-gradient(172deg,#202121,#111314);border-bottom:1px solid #ffffff21;z-index:1}
+.ex-title{display:flex;align-items:center;gap:16px}
+.ex-title i{width:7px;height:28px;background:var(--signal)}
+.ex-title strong{font-size:27px;letter-spacing:.03em}
+.ex-title span,.ex-theater small{font:500 15px/1 var(--mono),Noto,sans-serif;color:#b3b8b9;letter-spacing:.13em}
+.ex-theater{position:relative;display:flex;align-items:center;justify-content:center;flex-flow:column;gap:20px;padding:25px 45px 21px;background:radial-gradient(ellipse at center,#1d2429,#101011 64%,#070708)}
+#reel{flex:1;min-height:0;width:100%;display:grid;position:relative;place-items:center}
+#reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;outline:0}
+.ex-viewport{display:flex;flex-direction:column;min-width:0;min-height:0;align-items:flex-start;position:relative;background:radial-gradient(ellipse at center,#383b40,#151515);padding:8px;touch-action:pan-x pan-y!important}
+.ex-print{margin:auto;overflow:hidden;position:relative;flex:none;box-shadow:0 7px 38px #000e;-webkit-user-select:text;user-select:text}
+.ex-list{position:absolute;left:35px;top:110px;bottom:104px;pointer-events:none;z-index:3;width:490px}
+.ex-list.opened{pointer-events:auto;border:1px solid #ffffff29;background:#111314fa;box-shadow:0 4px 35px #000e}
+.ex-list .scroll{height:100%}
+.ex-list button{width:100%;text-align:left;height:52px;border-bottom:1px solid var(--line);justify-content:start;gap:16px;padding:8px 20px;font-weight:680}
+.ex-list button.current{background:var(--signal);color:white}
+.ex-list button small{font:500 15px var(--mono);opacity:.8}
+.ex-foot{border-top:1px solid #fff2;border-bottom:0;padding:12px 42px}
+.ex-foot [aria-pressed=true]{background:var(--signal)}
+.ex-num{min-width:117px;text-align:center;font:500 19px var(--mono)}
+.ex-num span{color:var(--soft)}
+.narrow .exhibit{grid-template-rows:127px minmax(0,1fr) auto}
+.narrow .ex-title strong{font-size:34px}
+.narrow .ex-title span{display:none}
+.narrow .ex-theater{padding-inline:10px}
+.narrow .ex-theater small{font-size:20px}
+.narrow .ex-num{font-size:26px;min-width:132px}
+.narrow .ex-foot{padding:22px}
+.narrow .ex-list{width:80%;top:150px;bottom:133px}
+.narrow .ex-list button{font-size:30px;height:83px}
+.narrow .ex-list button small{font-size:23px}

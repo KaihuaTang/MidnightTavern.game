@@ -1,0 +1,22 @@
+# Keep all distributed checksums identical across platforms.
+* -text
+*.png binary -delta
+*.jpg binary -delta
+*.webp binary -delta
+*.gif binary -delta
+*.mp4 binary -delta
+*.webm binary -delta
+*.mp3 binary -delta
+*.wav binary -delta
+*.ttf binary -delta
+*.otf binary -delta
+*.woff2 binary -delta
+*.pdf binary -delta
+*.webp.js binary -delta
+*.woff2.js binary -delta
+*.mp3.js binary -delta
+game.js -diff
+game.css -diff
+dist/MidnightTavern_PlayTheTurn.html -diff
+public/exhibit/press.json -diff
+

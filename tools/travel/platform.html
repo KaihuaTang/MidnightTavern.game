@@ -1,0 +1,36 @@
+<div id="boot" role="status" aria-label="正在进站 · Arriving">
+<style>
+#boot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;isolation:isolate;overflow:hidden;background:#0b0b0e;color:#fff7e9;font:700 14px/1.2 system-ui,sans-serif;letter-spacing:.08em}
+#boot:before,#boot:after{position:absolute;inset:0;content:"";pointer-events:none;z-index:-2}
+#boot:before{background:linear-gradient(180deg,#090a0ce0,#0b090add 47%,#090809d9 72%,#060709f5),url("./assets/art/foyer/concourse.webp") 55% 42% / cover;animation:mt-arrival 12s ease-out both}
+#boot:after{z-index:-1;background:radial-gradient(closest-side at 50% 45%,#df2d1f21,transparent 79%),repeating-linear-gradient(180deg,#0001 0 1px,transparent 1px 4px),radial-gradient(ellipse at 50%,transparent 20%,#0008)}
+@keyframes mt-arrival{from{transform:scale(1.07)}}
+#boot .mt-pass{width:min(78vw,358px);text-align:center;font:700 12px/1.4 ui-monospace,Consolas,monospace;color:#f2e9dc}
+#boot .mt-emblem{position:relative;width:146px;height:146px;margin:0 auto 28px;display:grid;place-items:center;border-radius:100%;background:linear-gradient(155deg,#53423c,#1d1919 36%,#14100f 74%,#2f221e);box-shadow:0 5px 18px #000a,0 0 48px #e72c162b,inset 0 0 0 1px #fff5,inset 0 0 0 5px #100f10,inset 0 0 0 6px #f9dbb84a}
+#boot .mt-emblem svg{color:#fdf2de;filter:drop-shadow(0 3px 1px #000)}
+#boot .mt-emblem:before,#boot .mt-emblem:after{position:absolute;inset:11px;content:"";border-radius:50%;background:repeating-conic-gradient(#efe2c673 0 1deg,transparent 1deg 6deg);mask:radial-gradient(closest-side,transparent 93%,#000 94%)}
+#boot .mt-emblem:after{inset:-3px;background:conic-gradient(#ffe0b8,transparent .5turn .62turn,#df2510 .88turn,#ff6f37);mask:radial-gradient(closest-side,transparent 95%,#000 96%);animation:spin 2.8s linear infinite}
+#boot .mt-route{display:flex;align-items:center;justify-content:center;gap:14px;font-size:10px;letter-spacing:.25em;white-space:nowrap;margin-bottom:10px;color:#ebc4a0}
+#boot .mt-route:before,#boot .mt-route:after{content:"";height:1px;width:44px;background:#f45435}
+#boot .mt-pass strong{display:block;font:900 clamp(32px,11vw,46px)/1.2 system-ui,sans-serif;letter-spacing:.09em;padding-left:.09em;text-shadow:0 4px 16px #08090ad9}
+#boot .mt-pass strong span{color:#ff4229}
+#boot .mt-pass small{display:block;font:700 clamp(10px,3.4vw,13px)/1.2 system-ui,sans-serif;color:#f6ecdf;letter-spacing:.29em;padding-left:.29em;margin:9px 0 39px}
+#boot .mt-track{position:relative;height:5px;background:#ffedde34;box-shadow:0 2px 4px #0006}
+#boot .mt-track:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to right,transparent 0 calc(4% - 1px),#171211 calc(4% - 1px) 4%)}
+#boot .mt-track>i{display:block;width:calc(100% * var(--loaded,0));height:100%;background:linear-gradient(90deg,#d4150d,#ff4822);position:relative;transition:width .22s ease}
+#boot .mt-track>i:before{content:"";position:absolute;top:-4px;right:0;width:2px;height:13px;background:#fff5d4;box-shadow:0 0 8px 2px #ff632d}
+#boot .mt-arriving{display:flex;align-items:center;justify-content:space-between;margin:14px 0 0;font:600 11px/1.2 ui-monospace,Consolas,monospace;letter-spacing:.125em}
+#boot .mt-arriving b{font-weight:500;letter-spacing:.075em;color:#c7bfb7}
+@media(max-height:440px){#boot .mt-emblem{zoom:.68;margin-bottom:16px}#boot .mt-route{margin-bottom:4px}#boot .mt-pass strong{font-size:34px}#boot .mt-pass small{margin:5px 0 24px}}
+@media(max-height:240px){#boot .mt-emblem{display:none}}
+@media(prefers-reduced-motion:reduce){#boot:before,#boot .mt-emblem:after{animation:none}#boot .mt-track>i{transition:none}}
+</style>
+<div class="mt-pass">
+ <div class="mt-emblem"><svg aria-hidden="true" class="station-mark" width="82" height="82" viewBox="0 0 72 72" fill="none"><path stroke="currentColor" stroke-width="3.5" d="M36 6a30 30 0 0 1 24.5 47.3L66 62H6l5.5-8.7A30 30 0 0 1 36 6Z"/><path fill="currentColor" fill-rule="evenodd" d="M31 3h10v10H31zM11 33v6H3v-6zm58 0v6h-8v-6zM31 27l10 0 9-9-1 16q5 9-3 15l10 10h-7l-9-7h-8l-9 7h-7l10-10q-8-6-3-15l-1-16zm-5 9q1 7 8 6-2-5-8-6zm20 0q-1 7-8 6 2-5 8-6zM34 15v7h4v-7zM17 51l-3 4-3-4 3-4zm44 0l-3 4-3-4 3-4z"/><path d="M26 59h20v6H26z" fill="currentColor"/></svg></div>
+ <div class="mt-route">NIGHT LINE &nbsp; / &nbsp; 79</div>
+ <strong>零时<span>酒馆</span></strong>
+ <small>MIDNIGHT TAVERN</small>
+ <div class="mt-track"><i></i></div>
+ <div class="mt-arriving"><span>正在进站 · ARRIVING</span><b aria-hidden="true">00 / 25</b></div>
+</div>
+</div>

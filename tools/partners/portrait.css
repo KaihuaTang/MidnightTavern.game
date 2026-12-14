@@ -1,0 +1,41 @@
+#stage :is(#view,#hud,#hover,#modals,#guidance,#photo),#toast,#in-transit{display:none!important}
+#stage.home.narrow #vista{inset:-230px -560px;background-size:cover;background-position:73% 50%}
+#stage.home.narrow #vista:after{background:linear-gradient(#07080ccc,#10131a11 28%,#181a1e00 52%,#10091366 90%)}
+#partners{position:fixed;inset:0 auto auto 0;z-index:99999;width:900px;height:1600px;overflow:hidden;transform-origin:0 0;font-family:Inter,Board,sans-serif;color:#fff9e7;pointer-events:none;font-weight:800}
+#partners>div{position:absolute}
+#partners .shade,#partners .cut,#partners .flash{inset:0}
+#partners .shade{background:linear-gradient(#04060ec9,#05081708 19%,transparent 28%,transparent 68%,#0507139a 83%,#02040b 100%),radial-gradient(ellipse at 50% 48%,#0000 52%,#05040a75)}
+#partners .cut{background:#020308}
+#partners .flash{background:linear-gradient(110deg,#c7faff,#fff,#fff0de)}
+#partners .glint{width:1450px;height:54px;top:752px;left:-218px;background:radial-gradient(closest-side,#ffeac9,#ffd3b0b3 9%,#de3f32a3 36%,#e21e1200);mix-blend-mode:screen;filter:blur(5px)}
+#partners .wiper{left:-140px;top:-260px;width:1180px;height:1980px;background:linear-gradient(90deg,#090c11,#141417 13%,#e33019 13%,#fb4430 87%,#090a0e 87%);box-shadow:inset 28px 0 0 #fcf9ed,inset -28px 0 0 #fff1da}
+#partners .wiper:after{content:"";position:absolute;inset:0 33%;background:repeating-linear-gradient(0deg,#0b0b0c 0 17px,#fc4226 17px 63px)}
+#partners .company{top:79px;left:57px;right:57px;display:flex;align-items:center;gap:16px}
+#partners .company svg{width:66px;height:66px}
+#partners .company>span{font:30px/1 Anton;letter-spacing:3px}
+#partners .company small{display:block;font:17px/1.05 Mono;letter-spacing:2.85px;margin-top:9px}
+#partners .serial{display:flex;align-items:center;font:30px/1 Anton;letter-spacing:3px;margin-left:auto}
+#partners .serial i{margin-right:18px;width:79px;height:13px;background:repeating-linear-gradient(120deg,#fa391d 0 5px,transparent 5px 10px)}
+#partners .serial span{color:#ff5b3d}
+#partners .serial small{font:900 21px/1 Board,Inter;letter-spacing:1px;margin-left:12px;color:#ffe2b9}
+#partners .caption{bottom:236px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:11px;text-align:center;white-space:nowrap;text-shadow:0 3px 9px #000,0 8px 27px #030912}
+#partners .caption b{display:block;font:900 45px/1.29 Board;letter-spacing:1px}
+#partners .sub{font:750 29px/1.2 Inter;color:#ffdeb2}
+#partners .tag{display:block;left:60px;top:243px;color:#fffaf2;text-shadow:0 3px 13px #04030c93;line-height:1}
+#partners .name{font:109px/1 Anton;display:block;letter-spacing:.5px;margin:0 0 18px}
+#partners .role{font:19px/1 Mono;background:#eb3822;padding:7px 13px 9px;display:inline-block;margin-bottom:17px;letter-spacing:3px;color:white;white-space:pre;text-shadow:none}
+#partners .hanzi{font:900 49px/1.1 Board;letter-spacing:5px}
+#partners .tag.top{top:236px;text-shadow:0 3px 10px #080613,0 6px 25px #180d259c}
+#partners .tag.top .name{font-size:86px;letter-spacing:0}
+#partners .tag.top .hanzi{font-size:45px}
+#partners .tag.top .hanzi:before,#partners .tag.brief .hanzi:before{display:inline-block;background:#f73e26;height:10px;width:66px;margin:0 17px 12px 0;content:""}
+#partners .tag.brief .name{font-size:81px}
+#partners .title{top:1043px;left:75px;width:750px;text-align:center}
+#partners .title i{width:284px;height:14px;background:repeating-linear-gradient(120deg,#fb3721 0 5px,transparent 6px 12px);display:block;margin:auto auto 13px}
+#partners .title div{font:900 145px/1.12 Board;letter-spacing:4px;text-shadow:0 8px 22px #0009}
+#partners .title b{color:#ff4327;font:inherit}
+#partners .title span{font:38px/1.3 Anton;letter-spacing:17.2px;padding-left:17px}
+#partners .legal{bottom:88px;width:820px;left:40px;color:#c9c5be;text-align:center;font:500 17.2px/1.42 Inter}
+#partners .legal b{display:block;margin-bottom:14px;color:#fff8eb;font:750 22px/1.25 Inter,Board;letter-spacing:.2px;white-space:nowrap}
+#partners .legal strong{color:#ffe1ae;font:900 27px/1 Board;letter-spacing:1px}
+
