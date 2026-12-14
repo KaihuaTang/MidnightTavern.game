@@ -1,0 +1,805 @@
+[
+  {
+    "kind": "u",
+    "id": 144,
+    "source": "terminal/reliquary/144.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 145,
+    "source": "terminal/reliquary/144.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 146,
+    "source": "terminal/reliquary/146-solo.png",
+    "box": [
+      0,
+      0,
+      1086,
+      1448
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 147,
+    "source": "terminal/reliquary/146.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 148,
+    "source": "terminal/reliquary/148.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 149,
+    "source": "terminal/reliquary/148.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 150,
+    "source": "terminal/reliquary/150.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 151,
+    "source": "terminal/reliquary/150.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 152,
+    "source": "terminal/reliquary/152-solo.png",
+    "box": [
+      0,
+      0,
+      1086,
+      1448
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 153,
+    "source": "terminal/reliquary/152.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 154,
+    "source": "terminal/reliquary/154.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 155,
+    "source": "terminal/reliquary/154.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 156,
+    "source": "terminal/reliquary/156-solo.png",
+    "box": [
+      0,
+      0,
+      1086,
+      1448
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 157,
+    "source": "terminal/reliquary/156.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 158,
+    "source": "terminal/reliquary/158.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 159,
+    "source": "terminal/reliquary/158.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 160,
+    "source": "terminal/reliquary/160.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 161,
+    "source": "terminal/reliquary/160.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 162,
+    "source": "terminal/reliquary/162.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 163,
+    "source": "terminal/reliquary/162.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 164,
+    "source": "terminal/reliquary/164.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 165,
+    "source": "terminal/reliquary/164.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 166,
+    "source": "terminal/reliquary/166.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 167,
+    "source": "terminal/reliquary/166.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 168,
+    "source": "terminal/reliquary/168.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 169,
+    "source": "terminal/reliquary/168.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 170,
+    "source": "terminal/reliquary/170.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 171,
+    "source": "terminal/reliquary/170.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 172,
+    "source": "terminal/reliquary/172.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 173,
+    "source": "terminal/reliquary/172.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 174,
+    "source": "terminal/reliquary/174.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 175,
+    "source": "terminal/reliquary/174.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 176,
+    "source": "terminal/reliquary/176.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 177,
+    "source": "terminal/reliquary/176.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 178,
+    "source": "terminal/reliquary/178.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 179,
+    "source": "terminal/reliquary/178.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 180,
+    "source": "terminal/reliquary/180.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 181,
+    "source": "terminal/reliquary/180.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 182,
+    "source": "terminal/reliquary/182.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 183,
+    "source": "terminal/reliquary/182.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 184,
+    "source": "terminal/reliquary/184.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 185,
+    "source": "terminal/reliquary/184.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 186,
+    "source": "terminal/reliquary/186.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 187,
+    "source": "terminal/reliquary/186.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 188,
+    "source": "terminal/reliquary/188.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 189,
+    "source": "terminal/reliquary/188.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 190,
+    "source": "terminal/reliquary/190.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 191,
+    "source": "terminal/reliquary/190.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 192,
+    "source": "terminal/reliquary/192.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 193,
+    "source": "terminal/reliquary/192.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 194,
+    "source": "terminal/reliquary/194.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 195,
+    "source": "terminal/reliquary/194.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 196,
+    "source": "terminal/reliquary/196.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 197,
+    "source": "terminal/reliquary/196.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 198,
+    "source": "terminal/reliquary/198.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 199,
+    "source": "terminal/reliquary/198.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 200,
+    "source": "terminal/reliquary/200.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 201,
+    "source": "terminal/reliquary/200.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 202,
+    "source": "terminal/reliquary/202.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 203,
+    "source": "terminal/reliquary/202.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 204,
+    "source": "terminal/reliquary/204.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 205,
+    "source": "terminal/reliquary/204.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 206,
+    "source": "terminal/reliquary/206.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 207,
+    "source": "terminal/reliquary/206.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 208,
+    "source": "terminal/reliquary/208.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 209,
+    "source": "terminal/reliquary/208.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 210,
+    "source": "terminal/reliquary/210.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 211,
+    "source": "terminal/reliquary/210.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 212,
+    "source": "terminal/reliquary/212.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 213,
+    "source": "terminal/reliquary/212.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 214,
+    "source": "terminal/reliquary/214-solo.png",
+    "box": [
+      0,
+      0,
+      1086,
+      1448
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 215,
+    "source": "terminal/reliquary/214.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "u",
+    "id": 251,
+    "source": "terminal/reliquary/251.png",
+    "box": [
+      0,
+      0,
+      1086,
+      1448
+    ]
+  }
+]

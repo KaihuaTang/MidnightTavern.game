@@ -1,0 +1,26 @@
+{
+  "render": [
+    1920,
+    1080
+  ],
+  "bounds": {
+    "h": 900,
+    "w": 1600,
+    "narrow": false,
+    "s": 1.2
+  },
+  "venue": 1,
+  "combat": false,
+  "triangles": 215812,
+  "feature": {
+    "x": 1482,
+    "y": 520,
+    "r": 107
+  },
+  "decoration": {
+    "x": 1482,
+    "y": 231,
+    "r": 89
+  },
+  "sha256": "508e82196e239d60532ad3d9d89cd0bade419dd46c20c20fb49dd3ddffe906d0"
+}

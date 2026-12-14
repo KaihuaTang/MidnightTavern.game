@@ -1,0 +1,860 @@
+[
+  {
+    "kind": "s",
+    "id": 0,
+    "source": "terminal/incantations/000.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 1,
+    "source": "terminal/incantations/000.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 2,
+    "source": "terminal/incantations/002.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 3,
+    "source": "terminal/incantations/002.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 4,
+    "source": "terminal/incantations/004.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 5,
+    "source": "terminal/incantations/004.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 6,
+    "source": "terminal/incantations/006.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 7,
+    "source": "terminal/incantations/006.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 8,
+    "source": "terminal/incantations/008.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 9,
+    "source": "terminal/incantations/008.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 10,
+    "source": "terminal/incantations/010.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 11,
+    "source": "terminal/incantations/010.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 12,
+    "source": "terminal/incantations/012.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 13,
+    "source": "terminal/incantations/012.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 14,
+    "source": "terminal/incantations/014.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 15,
+    "source": "terminal/incantations/014.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 16,
+    "source": "terminal/incantations/016.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 17,
+    "source": "terminal/incantations/016.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 18,
+    "source": "terminal/incantations/018.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 19,
+    "source": "terminal/incantations/018.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 20,
+    "source": "terminal/incantations/020.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 21,
+    "source": "terminal/incantations/020.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 22,
+    "source": "terminal/incantations/022.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 23,
+    "source": "terminal/incantations/022.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 24,
+    "source": "terminal/incantations/024.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 25,
+    "source": "terminal/incantations/024.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 26,
+    "source": "terminal/incantations/026.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 27,
+    "source": "terminal/incantations/026.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 28,
+    "source": "terminal/incantations/028.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 29,
+    "source": "terminal/incantations/028.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 30,
+    "source": "terminal/incantations/030.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 31,
+    "source": "terminal/incantations/030.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 32,
+    "source": "terminal/incantations/032.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 33,
+    "source": "terminal/incantations/032.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 34,
+    "source": "terminal/incantations/034.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 35,
+    "source": "terminal/incantations/034.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 36,
+    "source": "terminal/incantations/036.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 37,
+    "source": "terminal/incantations/036.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 38,
+    "source": "terminal/incantations/038.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 39,
+    "source": "terminal/incantations/038.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 40,
+    "source": "terminal/incantations/040.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 41,
+    "source": "terminal/incantations/040.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 42,
+    "source": "terminal/incantations/042.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 43,
+    "source": "terminal/incantations/042.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 44,
+    "source": "terminal/incantations/044.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 45,
+    "source": "terminal/incantations/044.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 46,
+    "source": "terminal/incantations/046.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 47,
+    "source": "terminal/incantations/046.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 48,
+    "source": "terminal/incantations/048.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 49,
+    "source": "terminal/incantations/048.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 50,
+    "source": "terminal/incantations/050.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 51,
+    "source": "terminal/incantations/050.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 52,
+    "source": "terminal/incantations/052.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 53,
+    "source": "terminal/incantations/052.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 54,
+    "source": "terminal/incantations/054.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 55,
+    "source": "terminal/incantations/054.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 56,
+    "source": "terminal/incantations/056.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 57,
+    "source": "terminal/incantations/056.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 58,
+    "source": "terminal/incantations/058.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 59,
+    "source": "terminal/incantations/058.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 60,
+    "source": "terminal/incantations/060.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 61,
+    "source": "terminal/incantations/060.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 62,
+    "source": "terminal/incantations/062.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 63,
+    "source": "terminal/incantations/062.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 64,
+    "source": "terminal/incantations/064.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 65,
+    "source": "terminal/incantations/064.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 66,
+    "source": "terminal/incantations/066.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 67,
+    "source": "terminal/incantations/066.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 68,
+    "source": "terminal/incantations/068.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 69,
+    "source": "terminal/incantations/068.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 70,
+    "source": "terminal/incantations/070.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 71,
+    "source": "terminal/incantations/070.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 72,
+    "source": "terminal/incantations/072.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 73,
+    "source": "terminal/incantations/072.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 74,
+    "source": "terminal/incantations/074.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 75,
+    "source": "terminal/incantations/074.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 76,
+    "source": "terminal/incantations/076.png",
+    "box": [
+      0,
+      0,
+      760,
+      1024
+    ]
+  },
+  {
+    "kind": "s",
+    "id": 77,
+    "source": "terminal/incantations/076.png",
+    "box": [
+      776,
+      0,
+      760,
+      1024
+    ]
+  }
+]

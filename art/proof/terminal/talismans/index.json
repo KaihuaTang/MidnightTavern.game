@@ -1,0 +1,926 @@
+[
+  {
+    "kind": "p",
+    "id": 0,
+    "source": "terminal/talismans/0.png",
+    "box": [
+      0,
+      0,
+      621,
+      618
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 1,
+    "source": "terminal/talismans/encore.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 2,
+    "source": "terminal/talismans/0.png",
+    "box": [
+      0,
+      630,
+      621,
+      624
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 3,
+    "source": "terminal/talismans/0.png",
+    "box": [
+      633,
+      630,
+      621,
+      624
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 4,
+    "source": "terminal/talismans/4.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 5,
+    "source": "terminal/talismans/4.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 6,
+    "source": "terminal/talismans/4.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 7,
+    "source": "terminal/talismans/4.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 8,
+    "source": "terminal/talismans/8.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 9,
+    "source": "terminal/talismans/8.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 10,
+    "source": "terminal/talismans/8.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 11,
+    "source": "terminal/talismans/8.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 12,
+    "source": "terminal/talismans/12.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 13,
+    "source": "terminal/talismans/12.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 14,
+    "source": "terminal/talismans/12.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 15,
+    "source": "terminal/talismans/12.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 16,
+    "source": "terminal/talismans/16.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 17,
+    "source": "terminal/talismans/16.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 18,
+    "source": "terminal/talismans/16.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 19,
+    "source": "terminal/talismans/16.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 20,
+    "source": "terminal/talismans/20.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 21,
+    "source": "terminal/talismans/20.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 22,
+    "source": "terminal/talismans/20.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 23,
+    "source": "terminal/talismans/20.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 24,
+    "source": "terminal/talismans/24.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 25,
+    "source": "terminal/talismans/24.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 26,
+    "source": "terminal/talismans/24.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 27,
+    "source": "terminal/talismans/24.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 28,
+    "source": "terminal/talismans/28.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 29,
+    "source": "terminal/talismans/28.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 30,
+    "source": "terminal/talismans/28.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 31,
+    "source": "terminal/talismans/encore.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 32,
+    "source": "terminal/talismans/32.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 33,
+    "source": "terminal/talismans/32.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 34,
+    "source": "terminal/talismans/32.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 35,
+    "source": "terminal/talismans/32.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 36,
+    "source": "terminal/talismans/36.png",
+    "box": [
+      0,
+      0,
+      621,
+      581
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 37,
+    "source": "terminal/talismans/36.png",
+    "box": [
+      633,
+      0,
+      621,
+      581
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 38,
+    "source": "terminal/talismans/36.png",
+    "box": [
+      0,
+      593,
+      621,
+      661
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 39,
+    "source": "terminal/talismans/36.png",
+    "box": [
+      633,
+      593,
+      621,
+      661
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 40,
+    "source": "terminal/talismans/40.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 41,
+    "source": "terminal/talismans/40.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 42,
+    "source": "terminal/talismans/40.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 43,
+    "source": "terminal/talismans/40.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 44,
+    "source": "terminal/talismans/44.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 45,
+    "source": "terminal/talismans/44.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 46,
+    "source": "terminal/talismans/44.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 47,
+    "source": "terminal/talismans/44.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 48,
+    "source": "terminal/talismans/48.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 49,
+    "source": "terminal/talismans/48.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 50,
+    "source": "terminal/talismans/encore.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 51,
+    "source": "terminal/talismans/48.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 52,
+    "source": "terminal/talismans/52.png",
+    "box": [
+      0,
+      0,
+      621,
+      618
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 53,
+    "source": "terminal/talismans/52.png",
+    "box": [
+      633,
+      0,
+      621,
+      618
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 54,
+    "source": "terminal/talismans/encore.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 55,
+    "source": "terminal/talismans/52.png",
+    "box": [
+      633,
+      630,
+      621,
+      624
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 56,
+    "source": "terminal/talismans/56.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 57,
+    "source": "terminal/talismans/56.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 58,
+    "source": "terminal/talismans/56.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 59,
+    "source": "terminal/talismans/56.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 60,
+    "source": "terminal/talismans/60.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 61,
+    "source": "terminal/talismans/60.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 62,
+    "source": "terminal/talismans/60.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 63,
+    "source": "terminal/talismans/60.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 64,
+    "source": "terminal/talismans/64.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 65,
+    "source": "terminal/talismans/64.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 66,
+    "source": "terminal/talismans/64.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 67,
+    "source": "terminal/talismans/64.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 68,
+    "source": "terminal/talismans/68.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 69,
+    "source": "terminal/talismans/68.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 70,
+    "source": "terminal/talismans/68.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 71,
+    "source": "terminal/talismans/68.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 72,
+    "source": "terminal/talismans/72.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 73,
+    "source": "terminal/talismans/72.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 74,
+    "source": "terminal/talismans/72.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 75,
+    "source": "terminal/talismans/72.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 76,
+    "source": "terminal/talismans/76.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 77,
+    "source": "terminal/talismans/76.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 78,
+    "source": "terminal/talismans/76.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 79,
+    "source": "terminal/talismans/76.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 80,
+    "source": "terminal/talismans/80.png",
+    "box": [
+      0,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 81,
+    "source": "terminal/talismans/80.png",
+    "box": [
+      633,
+      0,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 82,
+    "source": "terminal/talismans/80.png",
+    "box": [
+      0,
+      633,
+      621,
+      621
+    ]
+  },
+  {
+    "kind": "p",
+    "id": 83,
+    "source": "terminal/talismans/80.png",
+    "box": [
+      633,
+      633,
+      621,
+      621
+    ]
+  }
+]
