@@ -1,0 +1,11 @@
+{
+  "key": "nightwide",
+  "prompt": "Widescreen 16:9 original key art illustration for a big budget AAA urban fantasy trading card game. Single high quality dramatic illustration (absolutely NO TEXT, no logo, no lettering or numbers, no typography, no border). Explicit strong brand composition: KEEP THE LEFT 40% VERY DARK EMPTY ATMOSPHERIC SHADOW for a later-added logotype, visual energy all on RIGHT, incredibly beautiful cinematic anamorphic composition and rich colours, commercial polish. Use exact figure design of image 1, 2 for heroine Kinu, and image 3 for adorable ordinary orange tabby cat. Dynamic three-quarter perspective, low camera. Centre-right: lit by fire and neon rim lights, Kinu (attractive young adult anime face, luminous golden eyes and bright lilac short bob hair whipped in the wind with red X pin, pearl enamel mecha armor with red stripes, a little red scarf at her neck, six classical sharp white mechanical feather wings opening on hinges behind her) is tossing a single heavy BLACK credit-card sized collectible game card on its edge TOWARDS CAMERA, spiral brushed gold circuitry graphic and red clock circular pattern ONLY on the back of the card. It is a single trading card with no words, no text. Determined exuberant smirk, stunning eyes. To her right, a bold fluffy orange green-eyed cat with white paws and red collar leaps up to catch it from the reflective dark train carriage bar. Their figures are close, framed in the right half. Background high vaulted iron station under a storm, colossal glowing blood-red spectral Chinese dragon in sky, ghostly whales and cyan city through dimensional rifts, red express train headlights and clockwork glow like image two. Photoreal 3D volumes with beautifully stylised mature anime faces, distinctive fine bristle strokes and sparkling mist, glowing lacquer, deep blacks, confident silhouetted lighting. Coolest commercial poster. The heroine's head centered around x=66%, cat x=83%, card x=54% across the composition. NO printed title, no logos, no GUI, no watermarks. Darkness on left side.",
+  "transparent_background": false,
+  "references": [
+    "kinu",
+    "../tales/signal",
+    "captain",
+    "concourse"
+  ]
+}

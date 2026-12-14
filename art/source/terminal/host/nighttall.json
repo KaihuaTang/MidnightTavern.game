@@ -1,0 +1,11 @@
+{
+  "key": "nighttall",
+  "prompt": "Vertical 9:16 premium cinematic alternate cover art for an original magical railway / trading card JRPG in a vivid modern anime feature style, an absolute tour de force of illustration and colour. Very tall PORTRAIT. NO text, no numbers, no logos, no watermark, no borders, no linework for cards or interface. Exact characters of reference 1, reference 2 and the orange cat from reference 3. Heroic waist up view, diagonal composition. Above the tavern counter in an enormous dramatic clockwork train station at midnight. Kinu (short lavender bob-cut storm hair whipping in the wind red X pin, beautiful golden anime eyes, young adult mecha engineer in chunky angular pearl WHITE ENAMEL ARMOUR with black joints, crimson accents and red scarf, glistening transparent teal signal visor over her eyes, light from a glittering rail clock behind her casts fire-red rim lights, SIX crystalline hinged long mechanical blades folding out like mechanical angel wings behind her back) is looking down at us with the knowing smirk of a clever trickster. In front of her, sitting regally in foreground CENTER at chest height, a fluffy orange tabby cat with white paws and red bow collar looks intently into camera, holding down a single black-backed game card with a gold clock design under its paw on the bar. Orange embers, glowing actual rain, lens flare from a pale icy lunar crescent. Bold red spectral dragon in sky, huge midnight train gliding through a glowing art deco portal among the industrial trusses and stars. Her face is the focal point at 32% down from top, little cat face about 55%. Bottom 30% of the image is receding downward into DEEP BLACKNESS where typography will be added LATER, empty safe space for a logotype bottom third. Atmosphere of wonder and excitement, tangible lacquered metal texture, dynamic lighting, particle sparkle and atmospheric depth of field, carefully detailed features, stunningly rich painterly gradients, commercial JRPG cover.",
+  "transparent_background": false,
+  "references": [
+    "kinu",
+    "../tales/signal",
+    "captain",
+    "concourse"
+  ]
+}

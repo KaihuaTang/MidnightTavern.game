@@ -1,0 +1,8 @@
+{
+  "key": "captain-lids",
+  "prompt": "Edit this isolated portrait asset with ONE subtle expression change for the exact same character. The new portrait is to overlay the original. Preserve exact alpha cutout, exact image dimensions, original frame, view angle, scale, silhouette, anatomy, head pose, lighting, palette and ALL details pixel for pixel outside the eyes. EYES SOFTLY FULLY CLOSED in a warm, serene expression halfway through a gentle BLINK. Curve the lash line with the natural eyelids of a cat. Lids meet each other fully, pupils hidden. NO other change. Transparent background. Preserve 1536x1024 landscape. Orange tabby softly closes both eyes. Keep exact face, muzzle, orange tabby pattern and black whistle. Transparent alpha.",
+  "transparent_background": true,
+  "references": [
+    "captain"
+  ]
+}

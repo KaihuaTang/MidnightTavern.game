@@ -1,0 +1,8 @@
+{
+  "key": "marmalade-lids",
+  "prompt": "Edit target: image 1, a transparent head sprite of our original orange station cat. The animation needs a second, completely MATCHING frame of the SAME HEAD with its eyelids gently CLOSED. Only repaint the two tiny regions of the eyes. BOTH eyes closed completely in a natural, relaxed slow blink, thin dark russet slightly curved arcs tapering at the inner and outer corners, soft orange fur over the closed lids. No iris or white of eyes visible. Match proportions, ear and chin tips, whiskers, full silhouette, pink nose, exact same scale crop and position, expression, direction and fur details, light colours and shadow unchanged. Preserve the entire transparent alpha and transparent canvas. Single isolated whole head only, no border, no new details whatsoever.",
+  "transparent_background": true,
+  "references": [
+    "marmalade"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "key": "raw-matter",
+  "prompt": "Use case: texture-atlas. A beautiful crisp texture sample plate, exact SQUARE bitmap. Four equally sized square seamless material texture maps in a 2 x 2 GRID, with zero gap, no margins or bevels or border. Material surface scan directly overhead texture of exceptional tactile realism for a luxury game collector's cabinet. Each a uniform solid background for 3D texture mapping yet with character. \nTop left: handsome dark rich oiled reddish tobacco brown walnut burl wood with fine naturally swirling wood grain, restrained occasional knots, subtle scratches.\nTop right: sophisticated worn brushed and hand hammered antique brass, fine faint scratches, specular naturally mottled metal and tiny pitted detail, warm golden bronze metal color. \nBottom left: midnight blue-black burnished gunmetal industrial steel with fine linear scratches and patina.\nBottom right: rich very dark brown fine pebbled leather, tactile and subtle.\nPure surface materials only, four 1:1 flat square texture patches meeting precisely in the middle. Perfectly straight across edge to edge with NO dividing lines. Neutral even lighting, PBR diffuse maps, no highlights or gradients, no nails, no text, no objects, no seams.",
+  "transparent_background": false,
+  "references": null
+}

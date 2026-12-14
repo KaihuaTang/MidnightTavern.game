@@ -1,0 +1,9 @@
+{
+  "key": "back-orange",
+  "prompt": "Please edit ONLY the black cat inside the playing card reverse medal of the FIRST reference. Maintain all other details exactly. Same strong elegant heraldic silhouette but depict our ORIGINAL marmalade tabby cat with its characteristic WHITE bib and WHITE paws, eyes glowing JADE GREEN and striped copper burnt orange enameling with deeper dark glossy obsidian stripes and a fine silky brushwork rendering. Cat must look powerful as the boss of this midnight terminus, with tiny black whistle around neck on red ribbon and a striped elevated tail integrated into train rails as in original heraldic design. Keep background, moon, red neon surrounding ring and black metal perimeter exactly the same. Attaching second reference of our game cat to see the fur markings only. Preserve first reference composition EXACTLY, side view in profile and same image dimensions, 2:3 portrait with NO text.",
+  "transparent_background": false,
+  "references": [
+    "game_heartstone/midnight/art/source/terminal/backs/back.png",
+    "game_heartstone/midnight/art/source/terminal/host/captain.png"
+  ]
+}

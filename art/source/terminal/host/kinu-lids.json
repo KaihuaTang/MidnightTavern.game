@@ -1,0 +1,8 @@
+{
+  "key": "kinu-lids",
+  "prompt": "The exact same image as the reference, edited with a SINGLE LOCAL CHANGE: the anime woman's two eyes are now softly and fully closed in the middle of a gentle slow blink. Preserve precisely the original shape of the entire head, angle, nose, cheeks, smile, the pose, exact framing, hair, lighting, all the lashes and soft blush. Replace the irises with softly closed eyelids curving gently downward in the middle, the relaxed taper of real closed eyelash lines with slight fine upturned outer lashes. Comfortable and delicate. Nothing else changes. Stay pixel aligned for a high end game animation. Keep the exact same 1024x1536 transparent cutout with full alpha and portrait 2:3 aspect ratio. Background REMAINS transparent.",
+  "transparent_background": true,
+  "references": [
+    "kinu"
+  ]
+}
