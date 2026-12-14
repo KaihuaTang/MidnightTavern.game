@@ -1,0 +1,154 @@
+1
+00:00:00,490 --> 00:00:04,760
+零点一到，十二个世界共用一座车站。
+At midnight, twelve worlds share a single station.
+
+2
+00:00:05,030 --> 00:00:07,880
+开门的，是一只猫。
+The doorman is a cat.
+
+3
+00:00:08,060 --> 00:00:10,880
+我是绢羽。请出示车票。
+Kinu here. Tickets, please.
+
+4
+00:00:11,140 --> 00:00:13,380
+一张牌，就是一张票。
+Every card is a ticket.
+
+5
+00:00:13,650 --> 00:00:15,910
+84 位英雄，今晚选谁？
+84 heroes. Who rides tonight?
+
+6
+00:00:16,100 --> 00:00:17,870
+八位乘客，一个冠军。
+Eight seats. One champion.
+
+7
+00:00:18,140 --> 00:00:20,880
+买进手里，再让随从上场。
+Buy a minion. Play it from hand.
+
+8
+00:00:21,040 --> 00:00:22,430
+升级酒馆。
+Upgrade the tavern.
+
+9
+00:00:22,550 --> 00:00:24,910
+深蓝列车，第五回合加选一个技能。
+Ocean Express. Turn 5, one more power.
+
+10
+00:00:25,040 --> 00:00:26,920
+狐火夜市，两金买限定法术。
+Foxfire Fair. Spells for 2 Gold.
+
+11
+00:00:27,090 --> 00:00:29,830
+三位大魔导师，合成一张金卡。
+Three Archmages. One golden card.
+
+12
+00:00:30,010 --> 00:00:31,430
+再选一只六星随从。
+Pick a Tier 6 minion.
+
+13
+00:00:31,680 --> 00:00:35,290
+一排七个位置。谁打头阵？
+Seven slots in a row. Who leads?
+
+14
+00:00:35,620 --> 00:00:38,110
+同伴倒下，虫卵破壳补位。
+An ally falls. A hatchling steps in.
+
+15
+00:00:39,560 --> 00:00:41,950
+手牌够三张，焰尾多烧三格。
+3 cards in hand. 3 extra Firetrail hits.
+
+16
+00:00:42,130 --> 00:00:44,270
+护盾破碎，末班地铁反击。
+Shield down. Last Metro fires back.
+
+17
+00:00:44,580 --> 00:00:47,270
+一击破盾，再来一击。
+Break the Shield. Strike again.
+
+18
+00:00:48,020 --> 00:00:50,420
+十二张时刻表，写着同一个零点。
+Twelve lines. The same midnight.
+
+19
+00:00:50,610 --> 00:00:52,410
+怎么认出回家的路？
+Which way is home?
+
+20
+00:00:52,620 --> 00:00:55,380
+打一手家乡的牌，铁路就认得你。
+Play like you do at home. The rails know.
+
+21
+00:00:55,650 --> 00:00:59,740
+送十二位客人回家，拼出白姨的故事。
+Bring twelve guests home. Piece together Bai’s story.
+
+22
+00:01:00,030 --> 00:01:03,490
+六处战场，六套酒馆规矩。
+Six venues. Six sets of house rules.
+
+23
+00:01:04,080 --> 00:01:06,410
+第十一回合。号手只剩 2 点生命。
+Turn 11. Roarbugle is at 2 Health.
+
+24
+00:01:06,550 --> 00:01:08,940
+最后的钱，换一张镜面世界。
+Spend the last Gold on Mirror World.
+
+25
+00:01:09,040 --> 00:01:10,940
+连赢四轮，只剩一个对手。
+Four wins. One last rival.
+
+26
+00:01:11,040 --> 00:01:13,930
+金色无脸模特，属性变为左邻的两倍。
+Mannequin copies twice its left ally’s stats.
+
+27
+00:01:14,680 --> 00:01:17,830
+一次次交锋，牌桌逐渐清空。
+The board thins with every clash.
+
+28
+00:01:18,590 --> 00:01:20,380
+两位模特，正面交锋。
+A mirror match.
+
+29
+00:01:21,540 --> 00:01:22,870
+最后一击。
+One last hit.
+
+30
+00:01:24,320 --> 00:01:27,310
+五连胜，2 血夺冠。
+Five straight wins. Champion at 2 Health.
+
+31
+00:01:27,800 --> 00:01:31,560
+末班列车，给你留了座。
+We saved you a seat on the last train.
