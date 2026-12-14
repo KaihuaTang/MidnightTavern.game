@@ -1,0 +1,90 @@
+MIDNIGHT TAVERN  /  零时酒馆
+NONCOMMERCIAL FAN PROJECT  ·  非商业同人项目
+
+Produced and designed by Kaihua Tang (汤凯华)
+Implementation, art and audio by GPT-6.3-Astra
+Version 3.1  ·  2026
+
+This release is offered free of charge. The producer requests that the
+community keep it free, avoid advertising, paid access and resale, and
+credit its creators. This request expresses the project's intent. The
+permissions below govern each part of the distribution.
+
+1. GAME AND ADAPTATIONS  /  CC BY-SA 3.0
+
+Midnight Tavern, including the game source, original game art, game audio,
+manual, trailers and other creative adaptations, is shared under Creative
+Commons Attribution-ShareAlike 3.0 Unported, subject to the exceptions for
+third-party components and pre-existing rights below.
+
+    https://creativecommons.org/licenses/by-sa/3.0/
+    https://creativecommons.org/licenses/by-sa/3.0/legalcode
+
+The game adapts RINGFALL (断环协议) and material by SCP Wiki contributors.
+Keep the creator credits, the source references, the license and the
+adaptation notice. Identify changes and share adaptations under the same
+license or another license permitted by its terms. See the attribution
+files for the individual authors, sources and changes.
+
+This license permits commercial reuse if its conditions are met. No
+noncommercial limitation in this file applies to CC BY-SA material. The
+license text controls in case of any difference with this summary.
+
+2. INDEPENDENT PUBLICATION TOOLS  /  NONCOMMERCIAL USE ONLY
+
+Only the new, independent packaging and publication programs in the
+following files use this grant, to the extent the producer holds rights.
+
+    tools/travel.mjs
+    tools/pages.mjs
+
+Permission is granted without charge to run, copy, study, change and
+redistribute these tools solely for noncommercial purposes. Preserve this
+notice and identify changes in redistributed copies. Commercial use of
+these tools requires separate permission from the relevant rightsholder.
+This condition covers the tools alone. It does not attach to the files they
+assemble, to running the game, or to material available under other terms.
+
+3. OTHER RIGHTS AND NOTICES
+
+Third-party software, typefaces and recordings retain their original
+terms. Three.js is distributed under MIT, the bundled fonts under SIL OFL
+1.1 and the referenced VSCO 2 CE recordings under CC0 1.0. See the files
+under docs/licenses/ in the source or assets/licenses/ in the folder edition.
+The attribution.md and ringfall.md notices accompany the work. The large
+single-file edition embeds the notices in the HTML.
+
+The names Hearthstone, Warcraft, Warhammer 40,000 and other names of
+existing works identify influences. All trademarks belong to their owners.
+No endorsement, affiliation or trademark rights are implied. Prior licenses,
+public-domain material, statutory exceptions and other rights remain
+unaffected. No rights are claimed in material beyond those held by the
+respective contributors. The work and tools are provided as is, without
+warranty, to the extent permitted by applicable law.
+
+中文说明
+
+《零时酒馆》是免费发布的非商业同人作品。制作人兼总设计为汤凯华。
+程序、美术与声音由 GPT-6.3-Astra 实现。希望社区保留署名，免费分享，
+不用于广告、付费游玩和转售。具体权利按下列范围区分。
+
+一、游戏、游戏源码、美术、音频、说明书、宣传片及相关改编作品依
+知识共享署名—相同方式共享 3.0 未本地化版（CC BY-SA 3.0）发布。
+作品改编了《断环协议》和 SCP Wiki 作者的素材。请保留作者、原始来源、
+许可与改编说明，标明更改，并按许可要求分享衍生作品。该许可允许在满足
+条件时进行商业使用。上述非商业倡议不限制 CC BY-SA 已授予的权利。
+
+    https://creativecommons.org/licenses/by-sa/3.0/deed.zh-hans
+    https://scp-wiki.wikidot.com/licensing-guide
+
+二、仅对本次独立编写的 tools/travel.mjs 和 tools/pages.mjs，在制作人
+持有权利的范围内，免费允许以非商业目的运行、复制、研究、修改及再分发。
+再分发请保留本说明并标明改动。商用须另获相关权利人许可。这项限制仅适用于
+上述两份工具程序，不延伸至其打包的文件、游戏运行或另有授权的内容。
+
+三、第三方代码、字体、采样及商标均归原权利人，按各自条款处理。
+详细作者和来源见源码中的 docs/licenses/ 或文件夹版的 assets/licenses/。
+提到的原作名称用于说明灵感来源，不表示官方授权、隶属或认可。
+既有许可、公共领域和法律允许的使用不受影响。本项目在法律允许的范围内
+按现状提供，不作担保。
+
